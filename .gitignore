@@ -1,2 +1,4 @@
 ep*/output/
+ep*/clips/
 .env
+__pycache__/
