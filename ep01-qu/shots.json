@@ -1,0 +1,308 @@
+{
+  "episode": "01",
+  "title": "取",
+  "aspect": "9:16",
+  "resolution": "1080x1920",
+  "total_seconds": 39,
+  "style_zh": "暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字",
+  "style_en": "Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere",
+  "references": [
+    {
+      "id": "REF-01",
+      "name": "士兵",
+      "prompt_zh": "单人设定图，先秦步兵的背面与侧面全身像，头戴简单束发巾，身披深褐色旧皮甲，衣摆破损，肩背微驼，身形瘦削，站在空白旧宣纸背景前。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，画面中没有任何文字。",
+      "prompt_en": "Character sheet of one pre-Qin Chinese foot soldier, full-body back view and side view, plain cloth headwrap, worn dark-brown leather armor, tattered hem, slightly hunched, lean build, on blank aged rice paper. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, no text anywhere."
+    },
+    {
+      "id": "REF-02",
+      "name": "陶耳",
+      "prompt_zh": "单件道具设定图，一枚小巧的陶土耳朵雕塑，手工捏制，表面有细裂纹和指痕，涂着斑驳的暗朱红色，边缘干净平整，像一件出土文物，空白旧宣纸背景。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，画面中没有任何文字。",
+      "prompt_en": "Prop sheet of a single small hand-molded clay sculpture shaped like an ear, fine cracks and finger marks, patchy dark vermilion pigment, clean smooth edges, like an excavated artifact, on blank aged rice paper. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, no text anywhere."
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "start": 0,
+      "end": 4,
+      "generate_seconds": 5,
+      "references": [
+        "REF-01"
+      ],
+      "voiceover": "打完仗，怎么证明你杀了几个敌人？",
+      "first_frame_prompt_zh": "黄昏荒野，战斗已经结束，残破军旗斜插在地上，一名先秦士兵背对镜头独自站立，占画面高度约三分之一，远处是层层淡墨山影。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "first_frame_prompt_en": "Desolate plain at dusk after a battle, torn war banners leaning in the ground, a lone pre-Qin soldier standing with his back to camera at about one third of frame height, layered pale ink mountains beyond. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "video_prompt_zh": "镜头缓慢向前推近士兵的背影。破旗被风吹动，薄雾从左向右飘过。第3秒，士兵微微低头，看向自己的右手。动作克制，单一连续镜头。画面内容：黄昏荒野，战斗已经结束，残破军旗斜插在地上，一名先秦士兵背对镜头独自站立，占画面高度约三分之一，远处是层层淡墨山影。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "video_prompt_en": "Slow push-in toward the soldier's back. Torn banners stir in the wind, mist drifts left to right. At second 3 he slightly lowers his head to look at his right hand. Restrained motion, one continuous shot. Scene: Desolate plain at dusk after a battle, torn war banners leaning in the ground, a lone pre-Qin soldier standing with his back to camera at about one third of frame height, layered pale ink mountains beyond. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "negative_zh": "文字，字母，水印，印章，血液，伤口，写实人体残肢，恐怖面孔，清晰五官，照片写实，3D塑料感，高饱和，多余手指，畸形手，镜头抖动，画面闪烁，突然切镜，现代物品",
+      "negative_en": "text, letters, watermark, seal stamp, blood, wounds, realistic body parts, scary face, detailed facial features, photorealistic, plastic 3D look, high saturation, extra fingers, deformed hands, camera shake, flicker, sudden cuts, modern objects",
+      "accept": "看不到脸；画面第一秒就有风和雾在动；没有尸体和血",
+      "retry_hint": "士兵转身露脸：加\"始终背对镜头，不转身\""
+    },
+    {
+      "id": "02",
+      "start": 4,
+      "end": 7,
+      "generate_seconds": 5,
+      "references": [
+        "REF-01"
+      ],
+      "voiceover": "带人头回去？太重。",
+      "first_frame_prompt_zh": "侧面全景，先秦士兵弯腰拖着一只鼓胀沉重的粗麻袋，袋口扎紧，在雾中艰难前行，地面留下一道长长的拖痕。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "first_frame_prompt_en": "Side-on wide view, the pre-Qin soldier bends forward dragging a bulging heavy hemp sack tied shut, struggling through mist, a long drag mark on the ground behind. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "video_prompt_zh": "镜头水平跟随士兵从左向右移动。他用力拖一步、停一下、再拖一步，麻袋纹丝难动。最后一刻他松手，麻袋沉沉落地，扬起墨色尘土。画面内容：侧面全景，先秦士兵弯腰拖着一只鼓胀沉重的粗麻袋，袋口扎紧，在雾中艰难前行，地面留下一道长长的拖痕。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "video_prompt_en": "Camera tracks horizontally as the soldier moves left to right. He heaves one step, pauses, heaves again, the sack barely moving. At the end he lets go and it drops heavily, raising ink-like dust. Scene: Side-on wide view, the pre-Qin soldier bends forward dragging a bulging heavy hemp sack tied shut, struggling through mist, a long drag mark on the ground behind. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "negative_zh": "文字，字母，水印，印章，血液，伤口，写实人体残肢，恐怖面孔，清晰五官，照片写实，3D塑料感，高饱和，多余手指，畸形手，镜头抖动，画面闪烁，突然切镜，现代物品",
+      "negative_en": "text, letters, watermark, seal stamp, blood, wounds, realistic body parts, scary face, detailed facial features, photorealistic, plastic 3D look, high saturation, extra fingers, deformed hands, camera shake, flicker, sudden cuts, modern objects",
+      "accept": "麻袋扎紧，看不到里面的东西；能看出很重",
+      "retry_hint": "走得太轻松：加\"每一步都非常吃力，身体前倾45度\""
+    },
+    {
+      "id": "03",
+      "start": 7,
+      "end": 11,
+      "generate_seconds": 5,
+      "references": [
+        "REF-02"
+      ],
+      "voiceover": "古人的办法是：只割一只左耳。",
+      "first_frame_prompt_zh": "特写，漆黑背景中，一只布满老茧的手掌心向上，五指半合，掌中隐约露出一点暗朱红色，一束侧光从左上方照下。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "first_frame_prompt_en": "Close-up on pitch-black background, one calloused hand palm-up with fingers half closed, a hint of dark vermilion showing inside the palm, a single beam of side light from upper left. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "video_prompt_zh": "镜头固定不动。五指缓慢张开，露出掌心一枚涂着暗朱红色的陶土耳朵雕塑。第3秒完全张开后静止，只有微尘在光束中浮动。画面内容：特写，漆黑背景中，一只布满老茧的手掌心向上，五指半合，掌中隐约露出一点暗朱红色，一束侧光从左上方照下。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "video_prompt_en": "Locked camera. The fingers slowly open to reveal a small clay ear sculpture with dark vermilion pigment resting on the palm. Fully open at second 3, then still, only dust floating in the light beam. Scene: Close-up on pitch-black background, one calloused hand palm-up with fingers half closed, a hint of dark vermilion showing inside the palm, a single beam of side light from upper left. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "negative_zh": "文字，字母，水印，印章，血液，伤口，写实人体残肢，恐怖面孔，清晰五官，照片写实，3D塑料感，高饱和，多余手指，畸形手，镜头抖动，画面闪烁，突然切镜，现代物品",
+      "negative_en": "text, letters, watermark, seal stamp, blood, wounds, realistic body parts, scary face, detailed facial features, photorealistic, plastic 3D look, high saturation, extra fingers, deformed hands, camera shake, flicker, sudden cuts, modern objects",
+      "accept": "陶耳一眼能认出来，且明显是陶土制品；手有五根手指；这一镜要最精致，它同时是封面",
+      "retry_hint": "手指畸形：改用首帧图加尾帧图生成；像真耳朵：加\"明显的陶器裂纹，出土文物质感\""
+    },
+    {
+      "id": "04",
+      "start": 11,
+      "end": 16,
+      "generate_seconds": 5,
+      "references": [
+        "REF-02"
+      ],
+      "voiceover": "为什么是左耳？一种说法是：一人只有一只，没法多报。",
+      "first_frame_prompt_zh": "昏暗军帐内，一盏油灯，长案上整齐排着一列暗朱红色陶土耳朵雕塑，向画面深处延伸，案后坐着一名古代文吏的剪影，手持竹制算筹。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "first_frame_prompt_en": "Dim military tent with one oil lamp, a neat row of dark vermilion clay ear sculptures lined up on a long table receding into depth, the silhouette of an ancient Chinese clerk seated behind it holding bamboo counting rods. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "video_prompt_zh": "镜头沿长案缓慢向前移动，掠过一枚枚陶耳。文吏每数一枚，就放下一根算筹，节奏均匀。灯火摇曳，影子在帐壁上晃动。画面内容：昏暗军帐内，一盏油灯，长案上整齐排着一列暗朱红色陶土耳朵雕塑，向画面深处延伸，案后坐着一名古代文吏的剪影，手持竹制算筹。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "video_prompt_en": "Camera glides slowly forward along the table past the clay ears one by one. For each one the clerk sets down a counting rod in an even rhythm. The lamp flickers and shadows sway on the tent wall. Scene: Dim military tent with one oil lamp, a neat row of dark vermilion clay ear sculptures lined up on a long table receding into depth, the silhouette of an ancient Chinese clerk seated behind it holding bamboo counting rods. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "negative_zh": "文字，字母，水印，印章，血液，伤口，写实人体残肢，恐怖面孔，清晰五官，照片写实，3D塑料感，高饱和，多余手指，畸形手，镜头抖动，画面闪烁，突然切镜，现代物品",
+      "negative_en": "text, letters, watermark, seal stamp, blood, wounds, realistic body parts, scary face, detailed facial features, photorealistic, plastic 3D look, high saturation, extra fingers, deformed hands, camera shake, flicker, sudden cuts, modern objects",
+      "accept": "陶耳大小一致、排列整齐；没有出现纸张和文字",
+      "retry_hint": "出现竹简文字：加\"桌上只有陶耳、算筹和油灯\""
+    },
+    {
+      "id": "05",
+      "start": 16,
+      "end": 20,
+      "generate_seconds": 5,
+      "references": [
+        "REF-02"
+      ],
+      "voiceover": "后来，这个动作变成了一个字。你猜到了吗？",
+      "first_frame_prompt_zh": "空白旧宣纸上，左侧是一枚暗朱红色耳朵的平面剪影，右侧画面边缘露出一只墨黑色手的平面剪影，两者之间留有空隙。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "first_frame_prompt_en": "On blank aged rice paper, a flat dark vermilion silhouette of an ear on the left, a flat ink-black silhouette of a hand entering from the right edge, an empty gap between them. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "video_prompt_zh": "镜头固定。右侧的手缓慢伸向左侧的耳朵，速度越来越慢，在即将触碰的一刻停住。两个剪影的边缘开始像墨一样在纸上晕开，画面渐渐化为模糊墨迹。画面内容：空白旧宣纸上，左侧是一枚暗朱红色耳朵的平面剪影，右侧画面边缘露出一只墨黑色手的平面剪影，两者之间留有空隙。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "video_prompt_en": "Locked camera. The hand slowly reaches left toward the ear, slowing down, and stops just before touching. The edges of both silhouettes begin to bleed into the paper like wet ink until they dissolve into soft ink stains. Scene: On blank aged rice paper, a flat dark vermilion silhouette of an ear on the left, a flat ink-black silhouette of a hand entering from the right edge, an empty gap between them. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "negative_zh": "文字，字母，水印，印章，血液，伤口，写实人体残肢，恐怖面孔，清晰五官，照片写实，3D塑料感，高饱和，多余手指，畸形手，镜头抖动，画面闪烁，突然切镜，现代物品",
+      "negative_en": "text, letters, watermark, seal stamp, blood, wounds, realistic body parts, scary face, detailed facial features, photorealistic, plastic 3D look, high saturation, extra fingers, deformed hands, camera shake, flicker, sudden cuts, modern objects",
+      "accept": "耳在左、手在右，不能反；最后化成墨迹，好接下一镜的古字",
+      "retry_hint": "左右反了：直接水平翻转成片"
+    },
+    {
+      "id": "06",
+      "start": 20,
+      "end": 28,
+      "generate_seconds": 5,
+      "references": [],
+      "voiceover": "左边，是一只耳朵。右边，是一只手。以手执耳，就是——取。",
+      "first_frame_prompt_zh": "一张空白的旧宣纸，中央完全留白，只有四周边缘有淡淡的墨色晕染。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "first_frame_prompt_en": "A blank sheet of aged rice paper, center completely empty, only faint ink wash bleeding around the edges. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "video_prompt_zh": "镜头固定。边缘的墨色极其缓慢地流动和晕染，中央始终空白，纸面光线有轻微明暗变化，可循环播放。画面内容：一张空白的旧宣纸，中央完全留白，只有四周边缘有淡淡的墨色晕染。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "video_prompt_en": "Locked camera. The ink at the edges flows and bleeds extremely slowly, the center stays empty throughout, light on the paper shifts subtly, seamless loop. Scene: A blank sheet of aged rice paper, center completely empty, only faint ink wash bleeding around the edges. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "negative_zh": "文字，字母，水印，印章，血液，伤口，写实人体残肢，恐怖面孔，清晰五官，照片写实，3D塑料感，高饱和，多余手指，畸形手，镜头抖动，画面闪烁，突然切镜，现代物品",
+      "negative_en": "text, letters, watermark, seal stamp, blood, wounds, realistic body parts, scary face, detailed facial features, photorealistic, plastic 3D look, high saturation, extra fingers, deformed hands, camera shake, flicker, sudden cuts, modern objects",
+      "accept": "中央必须空白，没有任何笔画；古字后期叠加，不由模型生成",
+      "retry_hint": "中央出现图形：改用首帧图，并加\"中央保持空白\""
+    },
+    {
+      "id": "08A",
+      "start": 28,
+      "end": 31,
+      "generate_seconds": 5,
+      "references": [],
+      "voiceover": "你天天说的取快递、取外卖。",
+      "first_frame_prompt_zh": "现代公寓门口，水墨剪影风格，一名现代年轻人的侧影弯腰去拿地上的纸箱包裹，纸箱上有一条暗朱红色封带，暖黄灯光从门内透出，左侧是一面空白的墙。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "first_frame_prompt_en": "Modern apartment doorway in ink-wash silhouette style, side silhouette of a modern young person bending toward a cardboard parcel on the floor, one strip of dark vermilion tape on the box, warm light spilling from inside, a blank wall on the left. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "video_prompt_zh": "镜头固定。年轻人弯腰拿起包裹，直起身，把包裹托在手中，动作轻松日常。他的影子被灯光投在左侧墙上。画面内容：现代公寓门口，水墨剪影风格，一名现代年轻人的侧影弯腰去拿地上的纸箱包裹，纸箱上有一条暗朱红色封带，暖黄灯光从门内透出，左侧是一面空白的墙。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "video_prompt_en": "Locked camera. The young person bends down, picks up the parcel, stands up and holds it in one hand, casual everyday motion. Their shadow is cast on the wall at left. Scene: Modern apartment doorway in ink-wash silhouette style, side silhouette of a modern young person bending toward a cardboard parcel on the floor, one strip of dark vermilion tape on the box, warm light spilling from inside, a blank wall on the left. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "negative_zh": "文字，字母，水印，印章，血液，伤口，写实人体残肢，恐怖面孔，清晰五官，照片写实，3D塑料感，高饱和，多余手指，畸形手，镜头抖动，画面闪烁，突然切镜",
+      "negative_en": "text, letters, watermark, seal stamp, blood, wounds, realistic body parts, scary face, detailed facial features, photorealistic, plastic 3D look, high saturation, extra fingers, deformed hands, camera shake, flicker, sudden cuts",
+      "accept": "纸箱上没有任何文字和商标；墙上的影子清楚",
+      "retry_hint": "出现快递单：加\"纸箱完全空白，没有标签\""
+    },
+    {
+      "id": "08B",
+      "start": 31,
+      "end": 34,
+      "generate_seconds": 5,
+      "references": [
+        "REF-01"
+      ],
+      "voiceover": "这个字最早取的，是耳朵。",
+      "first_frame_prompt_zh": "同一面公寓墙壁的近景，墙上有一个清晰的影子，轮廓是一名身披皮甲的先秦士兵，一只手向前托着一小块暗朱红色的东西，现代人只在画面右缘露出一点衣角。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "first_frame_prompt_en": "Close view of the same apartment wall, a sharp shadow on it shaped like a pre-Qin soldier in leather armor, one hand held out with a small dark vermilion object on the palm, only the edge of the modern person's sleeve visible at the right of frame. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "video_prompt_zh": "镜头从右侧衣角缓慢横移到墙上的影子。影子的手慢慢抬高，像在展示掌中之物，随后灯光暗了一下，影子静止。画面内容：同一面公寓墙壁的近景，墙上有一个清晰的影子，轮廓是一名身披皮甲的先秦士兵，一只手向前托着一小块暗朱红色的东西，现代人只在画面右缘露出一点衣角。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "video_prompt_en": "Camera pans slowly from the sleeve at right to the shadow on the wall. The shadow's hand rises slowly as if presenting the object, then the light dips once and the shadow freezes. Scene: Close view of the same apartment wall, a sharp shadow on it shaped like a pre-Qin soldier in leather armor, one hand held out with a small dark vermilion object on the palm, only the edge of the modern person's sleeve visible at the right of frame. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "negative_zh": "文字，字母，水印，印章，血液，伤口，写实人体残肢，恐怖面孔，清晰五官，照片写实，3D塑料感，高饱和，多余手指，畸形手，镜头抖动，画面闪烁，突然切镜",
+      "negative_en": "text, letters, watermark, seal stamp, blood, wounds, realistic body parts, scary face, detailed facial features, photorealistic, plastic 3D look, high saturation, extra fingers, deformed hands, camera shake, flicker, sudden cuts",
+      "accept": "影子一眼能看出是古代士兵，和现代人形成反差",
+      "retry_hint": "影子变成现代人：以首帧图为准，减少运动，只保留横移"
+    },
+    {
+      "id": "09",
+      "start": 34,
+      "end": 39,
+      "generate_seconds": 5,
+      "references": [],
+      "voiceover": "那“取”下面，再加一个“女”呢？下一集，见。",
+      "first_frame_prompt_zh": "昏暗厅堂，一名披着暗朱红盖头的古代新娘背对镜头端坐，占画面高度约二分之一，身旁高几上点着一支红烛，四周沉入黑暗。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "first_frame_prompt_en": "Dim hall, an ancient Chinese bride under a dark vermilion veil seated with her back to camera at about half of frame height, one red candle burning on a tall stand beside her, surroundings sinking into darkness. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "video_prompt_zh": "镜头极慢推近。烛火轻轻摇曳，盖头边缘微动。第3秒，烛火突然熄灭，画面瞬间变黑，只剩一缕青烟，随后全黑。画面内容：昏暗厅堂，一名披着暗朱红盖头的古代新娘背对镜头端坐，占画面高度约二分之一，身旁高几上点着一支红烛，四周沉入黑暗。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。",
+      "video_prompt_en": "Extremely slow push-in. The candle flame sways, the veil edge stirs slightly. At second 3 the flame suddenly goes out, the frame drops into darkness with one thin wisp of smoke, then full black. Scene: Dim hall, an ancient Chinese bride under a dark vermilion veil seated with her back to camera at about half of frame height, one red candle burning on a tall stand beside her, surroundings sinking into darkness. Dark Chinese 2D animation, bleeding ink-wash texture, shadow-puppet-like silhouetted figures, aged rice paper grain, desaturated ink black and grey-brown palette, dark vermilion as the only accent color, side backlight, thin mist, generous negative space, faces always hidden in shadow, vertical 9:16, main subject in the upper-middle of frame, bottom quarter kept clean, no text anywhere.",
+      "negative_zh": "文字，字母，水印，印章，血液，伤口，写实人体残肢，恐怖面孔，清晰五官，照片写实，3D塑料感，高饱和，多余手指，畸形手，镜头抖动，画面闪烁，突然切镜，现代物品",
+      "negative_en": "text, letters, watermark, seal stamp, blood, wounds, realistic body parts, scary face, detailed facial features, photorealistic, plastic 3D look, high saturation, extra fingers, deformed hands, camera shake, flicker, sudden cuts, modern objects",
+      "accept": "新娘始终背对镜头；结尾是全黑",
+      "retry_hint": "没有熄灭：第3秒处剪辑直接切黑，保留烟的画面"
+    }
+  ],
+  "glyph_overlay": {
+    "on_shot": "06",
+    "box_px": 1100,
+    "center": [
+      540,
+      760
+    ],
+    "timeline": [
+      {
+        "t": 20.0,
+        "asset": "assets/取-甲骨文-全墨.png",
+        "do": "0.4秒淡入"
+      },
+      {
+        "t": 21.2,
+        "asset": "assets/取-甲骨文-耳红.png",
+        "do": "说到\"耳朵\"时切换"
+      },
+      {
+        "t": 23.7,
+        "asset": "assets/取-甲骨文-手红.png",
+        "do": "说到\"手\"时切换"
+      },
+      {
+        "t": 25.0,
+        "asset": "assets/取-甲骨文-全墨.png",
+        "do": "恢复全墨，缓慢放大到105%"
+      },
+      {
+        "t": 27.0,
+        "asset": "assets/取-楷书.png",
+        "do": "0.2秒溶解替换，从110%落到100%，对准重鼓"
+      }
+    ]
+  },
+  "voice": {
+    "style_zh": "中年男声，低沉、干净、近距离收音，像深夜在耳边讲一件旧案。语速中等偏慢，每分钟约240字。克制，不煽情，不要播音腔，不要刻意恐怖。",
+    "style_en": "Middle-aged male Mandarin voice, low, dry and close-miked, like recounting an old case late at night. Medium-slow pace, restrained, no announcer tone, not theatrically scary.",
+    "lines": [
+      {
+        "text": "打完仗，怎么证明你杀了几个敌人？",
+        "direction": "平静发问，\"几个\"稍重"
+      },
+      {
+        "text": "带人头回去？太重。",
+        "direction": "\"太重\"前停半秒，轻描淡写"
+      },
+      {
+        "text": "古人的办法是：只割一只左耳。",
+        "direction": "\"左耳\"放慢、压低"
+      },
+      {
+        "text": "为什么是左耳？一种说法是：一人只有一只，没法多报。",
+        "direction": "像在解释账目，冷静"
+      },
+      {
+        "text": "后来，这个动作变成了一个字。你猜到了吗？",
+        "direction": "句尾上扬，说完留一拍"
+      },
+      {
+        "text": "左边，是一只耳朵。右边，是一只手。",
+        "direction": "两句等速，中间停顿，配合字形变红"
+      },
+      {
+        "text": "以手执耳，就是——取。",
+        "direction": "破折号处停一秒，\"取\"短促有力"
+      },
+      {
+        "text": "你天天说的取快递、取外卖。",
+        "direction": "语气忽然轻松，生活化"
+      },
+      {
+        "text": "这个字最早取的，是耳朵。",
+        "direction": "收回冷静，\"耳朵\"放慢"
+      },
+      {
+        "text": "那“取”下面，再加一个“女”呢？下一集，见。",
+        "direction": "先好奇，后低声收尾"
+      }
+    ]
+  },
+  "music": {
+    "zh": "纯器乐，暗黑国风极简配乐，低音大鼓、古琴单音、箫的长音，大量留白，约60拍每分钟，0到7秒压抑低鸣，7秒处骤停一秒，16秒起心跳般的鼓点渐强，25秒一记重鼓，28秒转为轻松拨弦，31秒回到低鸣，39秒戛然而止，无人声",
+    "en": "Instrumental only, minimalist dark Chinese score, deep taiko-like dagu drum, single guqin notes, long xiao tones, lots of silence, about 60 bpm. 0-7s low drone; hard stop for one second at 7s; heartbeat drum builds from 16s; one heavy hit at 25s; light plucked strings at 28s; back to drone at 31s; abrupt end at 39s. No vocals"
+  },
+  "sfx": [
+    {
+      "time": "0–4",
+      "sound": "荒野风声，旗布抖动"
+    },
+    {
+      "time": "4–7",
+      "sound": "粗麻袋拖过沙土，最后沉闷落地"
+    },
+    {
+      "time": "7–11",
+      "sound": "静默，只有一声陶器轻碰"
+    },
+    {
+      "time": "11–16",
+      "sound": "竹算筹一根根落在木案上"
+    },
+    {
+      "time": "16–20",
+      "sound": "墨滴入水，低频心跳"
+    },
+    {
+      "time": "20、22.5",
+      "sound": "各一声编钟"
+    },
+    {
+      "time": "约 27",
+      "sound": "一记重鼓，对准\"取\"字落下"
+    },
+    {
+      "time": "28–31",
+      "sound": "现代门铃一声，纸箱摩擦"
+    },
+    {
+      "time": "31–34",
+      "sound": "风声回来"
+    },
+    {
+      "time": "约 37",
+      "sound": "烛火熄灭的\"噗\"声，随后全静"
+    }
+  ]
+}
