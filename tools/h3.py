@@ -7,12 +7,14 @@
   python tools/h3.py all --resolution 2K  # 全部出 2K
   python tools/h3.py C01 --dry-run        # 只检查，不花钱
 
+其他剧集加 --ep，如 --ep shenshang-youguai/ep01-dagengren
 国际站账号先设置 MINIMAX_BASE_URL=https://api.minimax.io
 """
 import argparse, base64, json, os, sys, time, urllib.error, urllib.request
 from pathlib import Path
 
-EP = Path(__file__).resolve().parent.parent / "ep01-qu"
+ROOT = Path(__file__).resolve().parent.parent
+EP = ROOT / "ep01-qu"
 BASE = os.environ.get("MINIMAX_BASE_URL", "https://api.minimax.cn").rstrip("/")
 
 
@@ -39,12 +41,15 @@ def image(item_id, frames, role):
 
 
 def main():
+    global EP
     a = argparse.ArgumentParser()
+    a.add_argument("--ep", default="ep01-qu", help="剧集文件夹，相对仓库根目录")
     a.add_argument("clips", nargs="+")
     a.add_argument("--resolution", default="768P", choices=["768P", "2K"])
     a.add_argument("--takes", type=int, default=1)
     a.add_argument("--dry-run", action="store_true")
     a = a.parse_args()
+    EP = ROOT / a.ep
     ep = json.loads((EP / "shots.json").read_text(encoding="utf-8"))
     frames = {f["id"]: f for f in ep["frames"]}
     clips = {c["id"]: c for c in ep["clips"]}

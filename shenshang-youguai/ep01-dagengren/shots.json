@@ -1,0 +1,673 @@
+{
+  "series": "身上有怪",
+  "episode": "01",
+  "title": "打更人",
+  "model": "MiniMax-H3",
+  "total_seconds": 96,
+  "style_zh": "东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印",
+  "style_en": "Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes.",
+  "references": [
+    {
+      "id": "REF-01",
+      "name": "更夫",
+      "prompt_zh": "角色设定图，正面、侧面、背面全身像。一个成年男性布偶更夫，身形瘦高微驼，靛蓝扎染长衫，朱红色布腰带，头戴旧毡帽，两粒深色旧扣子做眼睛，脸是米白旧棉布，嘴是一道朱红粗棉线缝紧的针脚，针眼里漏出金色的光，怀里抱着一只旧木梆子。素色背景。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "REF-02",
+      "name": "阿照",
+      "prompt_zh": "角色设定图，正面、侧面、背面全身像。一个成年女性布偶，明黄色丝绸上衣，翠绿缎面长裙，乌黑丝线发髻上插着一根银针，两粒琥珀色扣子做眼睛，脸是米白棉布，嘴是一道朱红细线缝紧的针脚。素色背景。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "REF-03",
+      "name": "布城",
+      "prompt_zh": "场景设定图，一座由无数布块缝成的东方古城，层层叠叠的屋顶是靛蓝、朱红、翠绿的织锦，窗户是透着金光的明黄丝绸，街巷是粗布，夜空是一整块巨大的靛蓝扎染布，星星是绣上去的银线，俯瞰全景。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "REF-04",
+      "name": "嘴里的房间",
+      "prompt_zh": "场景设定图，一个藏在布偶嘴里的小房间，四壁是深红丝绒，拱顶垂着金色流苏，墙上一道道粗针脚的缝隙里透进蓝色夜光，地上铺着小小的绣花地毯，中间一盏发出金光的小灯笼。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，画面中没有任何文字和水印。"
+    }
+  ],
+  "frames": [
+    {
+      "id": "F01A",
+      "file": "frames/F01A.png",
+      "size": "1080x1920",
+      "references": [],
+      "edit_from": null,
+      "prompt_zh": "一张巨大的书生布偶的脸占满整个画面，朱红织锦的皮肤上绣满金色云纹，双眼是两粒巨大的黑扣子，嘴巴微微张开，嘴里射出强烈的金光。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F01B",
+      "file": "frames/F01B.png",
+      "size": "1080x1920",
+      "references": [],
+      "edit_from": "F01A",
+      "prompt_zh": "同一张巨大的书生布偶的脸，嘴巴大张如宫殿大门，一条朱红丝绸从嘴里像长毯一样铺下来，一个只有他牙齿高的小布偶穿着翠绿长袍站在红毯上，背后金光万丈。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F02A",
+      "file": "frames/F02A.png",
+      "size": "1080x1920",
+      "references": [],
+      "edit_from": null,
+      "prompt_zh": "翠绿长袍小布偶的脸部特写，他站在金光中，嘴巴正张开，嘴里又站着一个更小的布偶，更小的布偶嘴里也透出光。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F03A",
+      "file": "frames/F03A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-03"
+      ],
+      "edit_from": null,
+      "prompt_zh": "白天，布缝成的东方古城大街上，成千上万个穿着五彩丝绸的布偶仰头望天，嘴巴张开，每张嘴里都透着金光，如同一片灯海，天空是明亮的青绿丝绸。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F03B",
+      "file": "frames/F03B.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-03"
+      ],
+      "edit_from": "F03A",
+      "prompt_zh": "同一条大街，天色变成深靛蓝，成千上万个布偶的嘴都被朱红丝线缝成一道整齐的针脚，金光全部熄灭，一根高如宝塔的银针悬在城市上空，针尾拖着一条横贯天空的朱红丝线。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F04A",
+      "file": "frames/F04A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-03"
+      ],
+      "edit_from": null,
+      "prompt_zh": "高空俯瞰，夜晚的布城全景，无数金色小窗，远处群山是层叠的群青与紫色绸缎，夜空像一床巨大的靛蓝扎染被子盖在城市上方，银线绣成的星河横贯天际，画面上半部留出干净的夜空。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F05A",
+      "file": "frames/F05A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01"
+      ],
+      "edit_from": null,
+      "prompt_zh": "深夜的窄巷，两侧高耸的靛蓝与紫色织锦墙面直插夜空，更夫布偶从巷子深处朝镜头走来，嘴上的朱红针脚里漏出一束束金色光线，像手电一样照亮飘浮的棉絮。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F06A",
+      "file": "frames/F06A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01"
+      ],
+      "edit_from": null,
+      "prompt_zh": "更夫布偶嘴部的极近特写，朱红粗棉线缝成的针脚横贯画面，每个针眼都射出金光。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F06B",
+      "file": "frames/F06B.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-02",
+        "REF-04"
+      ],
+      "edit_from": null,
+      "prompt_zh": "嘴里的房间，拇指大的阿照布偶提着小灯笼站在绣花地毯上，回头望向镜头，身后巨大的朱红针脚像一排栅栏，缝隙外是靛蓝的夜。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F07A",
+      "file": "frames/F07A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01"
+      ],
+      "edit_from": null,
+      "prompt_zh": "更夫布偶坐在小桌前，双手捧着一只冒着白色棉絮热气的大碗，凑近碗边小心地吹，桌布是翠绿缎面，灯光金黄。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F08A",
+      "file": "frames/F08A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01",
+        "REF-02"
+      ],
+      "edit_from": null,
+      "prompt_zh": "长巷尽头的一扇明黄丝绸大窗，窗内阿照布偶坐在灯下缝补一件衣裳，剪影清晰，窗外更夫布偶的背影站在靛蓝阴影里，手里的梆子停在半空。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F09A",
+      "file": "frames/F09A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-02"
+      ],
+      "edit_from": null,
+      "prompt_zh": "窗内近景，阿照布偶伏在桌上睡着了，手里还捏着针线，一盏油灯被风吹得倾斜，火苗是几缕朱红与橙色丝线，窗帘是明黄丝绸，被狂风吹得鼓起。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F10A",
+      "file": "frames/F10A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01",
+        "REF-03"
+      ],
+      "edit_from": null,
+      "prompt_zh": "巷子尽头，一条由千万根朱红、橙、金色丝线织成的火龙从窗户冲天而起，盘绕整座房子，照红了靛蓝夜空，更夫布偶渺小的背影站在前方。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F11A",
+      "file": "frames/F11A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01"
+      ],
+      "edit_from": null,
+      "prompt_zh": "更夫布偶脸部大特写，两粒黑扣子眼睛里映着红色火光，手指颤抖着按在嘴上的朱红针脚上，针眼里的金光忽明忽暗，背景是虚化的朱红火海。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F12A",
+      "file": "frames/F12A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01"
+      ],
+      "edit_from": null,
+      "prompt_zh": "更夫布偶仰起头，嘴上的朱红粗线被撑到极限，第一根线已经崩断，刺眼的金白色光从裂口喷出，背景是朱红火海与靛蓝夜空。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F12B",
+      "file": "frames/F12B.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01"
+      ],
+      "edit_from": "F12A",
+      "prompt_zh": "更夫布偶仰天大喊，嘴巴完全张开，断裂的朱红线头向四周飞散，一道金白色光柱从嘴里直冲夜空，把整片靛蓝天空照得通明。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F13A",
+      "file": "frames/F13A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-03"
+      ],
+      "edit_from": null,
+      "prompt_zh": "夜空中，金色光柱散开成亿万只金线绣成的飞蛾，飞过整座靛蓝布城的上空，下方第一排窗户刚刚亮起。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F13B",
+      "file": "frames/F13B.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-03"
+      ],
+      "edit_from": "F13A",
+      "prompt_zh": "同一角度，整座布城的千万扇窗全部亮起，金黄、橙红、翠绿、青蓝，如同银河落在地上，金色飞蛾漫天。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F14A",
+      "file": "frames/F14A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-03"
+      ],
+      "edit_from": null,
+      "prompt_zh": "巷子里，成百上千个五彩布偶举着木桶，青绿与宝蓝色的丝绸水流从桶中飞出，在空中汇成一条巨大的丝绸河流，扑向朱红丝线火海。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F15A",
+      "file": "frames/F15A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01",
+        "REF-02"
+      ],
+      "edit_from": null,
+      "prompt_zh": "黎明，粉紫与浅金色的天空，白色棉絮像雪一样飘落，巷子安静，更夫布偶站着，嘴角挂着断掉的线头，嘴里没有光；对面门口，阿照布偶披着衣裳站着，嘴上缝着朱红细线，两人相隔几步。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F16A",
+      "file": "frames/F16A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-02"
+      ],
+      "edit_from": null,
+      "prompt_zh": "阿照布偶脸部特写，粉金色晨光，她从发髻上取下银针，针尖挑起自己嘴上的第一针朱红细线。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F17A",
+      "file": "frames/F17A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-02"
+      ],
+      "edit_from": "F16A",
+      "prompt_zh": "阿照布偶的嘴部特写，朱红细线已经松开，双唇微启，嘴里透出温暖的金光。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F17B",
+      "file": "frames/F17B.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01",
+        "REF-04"
+      ],
+      "edit_from": null,
+      "prompt_zh": "嘴里的小房间，四壁是明黄丝绸，坐着一个拇指大的更夫布偶，怀里紧紧抱着一只小木梆子，抬头望向镜头，他周围的墙上密密麻麻绣满了小小的梆子图案。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由靛蓝扎染、朱红织锦、明黄丝绸、翠绿缎面和绣线缝制而成，色彩浓烈鲜明，强烈的冷暖对比，史诗级微缩场景，体积光，电影级布光与景深，粗针脚、绣花和布料纤维清晰可见，布偶的眼睛是两粒旧扣子，人物均为成年人，神秘、温柔、震撼，不恐怖，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    }
+  ],
+  "clips": [
+    {
+      "id": "S01",
+      "timeline": [
+        0,
+        5
+      ],
+      "duration": 5,
+      "use_seconds": [
+        0,
+        5
+      ],
+      "first_frame": "F01A",
+      "last_frame": "F01B",
+      "voiceover": "古书里说，有个书生，能从嘴里吐出一个人。",
+      "hook": "第一秒就是一张顶天立地的脸，嘴像城门一样打开",
+      "color": "朱红与纯金",
+      "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. A colossal scholar puppet face fills the frame. Its embroidered mouth slowly opens like palace gates and blinding golden light pours out. A vermilion silk carpet unrolls from inside the mouth toward the camera, and a tiny puppet in an emerald robe walks out along it, no taller than the giant's teeth. The camera pulls out with small amplitude at slow speed to reveal the scale. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Heavy brocade stretching like creaking gates, a deep airy boom as light spills out, silk unrolling fast, tiny footsteps on cloth.\n\nnon_diegetic_music: N/A",
+      "accept": "巨脸有压迫感；小人和巨脸大小悬殊",
+      "retry_hint": "比例不够悬殊：F01B 里把小人改成\"只有嘴唇厚度那么高\""
+    },
+    {
+      "id": "S02",
+      "timeline": [
+        5,
+        9
+      ],
+      "duration": 4,
+      "use_seconds": [
+        0,
+        4
+      ],
+      "first_frame": "F02A",
+      "last_frame": null,
+      "voiceover": "那个人嘴里，还藏着一个人。",
+      "hook": "无限嵌套的俯冲，一张嘴里还有一张嘴",
+      "color": "翠绿、紫、明黄、青绿轮换",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. The emerald-robed puppet opens his mouth and inside stands an even smaller puppet, whose mouth also opens and glows. The camera pushes in with large amplitude at fast speed, diving through one glowing mouth after another, each world a different vivid color: emerald, violet, marigold, turquoise, until pure golden light fills the frame. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: A rushing dive through layered cloth, each mouth passing with a soft whoosh, rising in pitch into a bright shimmer.\n\nnon_diegetic_music: N/A",
+      "accept": "有连续穿越的感觉，层次至少三层",
+      "retry_hint": "层次混乱：只保留两层，末尾用金光盖住"
+    },
+    {
+      "id": "S03",
+      "timeline": [
+        9,
+        16
+      ],
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "first_frame": "F03A",
+      "last_frame": "F03B",
+      "voiceover": "后来，这门本事失传了。人们只学会了藏，忘了怎么吐出来。",
+      "hook": "高如宝塔的银针从天而降，把一座城的嘴缝上",
+      "color": "从五彩白昼骤变为靛蓝黑夜",
+      "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 7.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. Thousands of colorful puppets stand in the street gazing upward, golden light glowing from every open mouth like a sea of lanterns. A silver needle as tall as a pagoda descends from the sky trailing a river of vermilion thread. It sweeps over the crowd in one long graceful arc, and row after row the glowing mouths are neatly closed with stitches, the golden lights going out in a wave from front to back. The bright turquoise sky darkens into deep indigo. The camera pedestals up with large amplitude at slow speed. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: A vast metallic hum as the giant needle descends, thread rushing like a river, thousands of tiny stitches rippling away into the distance, then a hushed silence.\n\nnon_diegetic_music: N/A",
+      "accept": "光像波浪一样熄灭；针足够巨大；缝合要优雅，不血腥",
+      "retry_hint": "看着疼：加 painless and gentle, like sewing buttons onto cloth"
+    },
+    {
+      "id": "S04",
+      "timeline": [
+        16,
+        20
+      ],
+      "duration": 4,
+      "use_seconds": [
+        0,
+        4
+      ],
+      "first_frame": "F04A",
+      "last_frame": null,
+      "voiceover": "",
+      "hook": "整片夜空是一床会呼吸的被子（片名在此出现）",
+      "color": "群青、紫、点点金黄",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. The camera glides slowly forward high above the night city of cloth. The indigo quilt sky ripples gently like something breathing in its sleep, the embroidered silver river of stars shimmers, and golden windows go dark one by one until only one window at the far end of a long lane stays lit. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: A huge soft breath of fabric, distant wind, faint wooden clapper far away: two slow knocks.\n\nnon_diegetic_music: N/A",
+      "accept": "最后只剩一扇亮着的窗；上方留白放片名",
+      "retry_hint": "窗户没有熄灭：不强求，后期压暗"
+    },
+    {
+      "id": "S05",
+      "timeline": [
+        20,
+        26
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F05A",
+      "last_frame": null,
+      "voiceover": "城里有个打更的，三年没喊过一声。",
+      "hook": "一个嘴里会漏光的人",
+      "color": "靛蓝包围中的一道金光",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. The night watchman puppet walks slowly toward the camera down a towering narrow lane, knocking his wooden clapper twice. With every step, thin rays of golden light leak through the vermilion stitches of his mouth and sweep across the walls like tiny searchlights, lighting drifting cotton fluff. He stops, glances around, and carefully covers his mouth with one hand; the lane falls dark blue at once. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Two hollow knocks of a wooden clapper echoing down the lane, soft cloth footsteps, a muffled hush as he covers his mouth.\n\nnon_diegetic_music: N/A",
+      "accept": "光确实从针眼里漏出；捂嘴时画面变暗",
+      "retry_hint": "光从外面打：加 the only light source is inside his mouth"
+    },
+    {
+      "id": "S06",
+      "timeline": [
+        26,
+        31
+      ],
+      "duration": 5,
+      "use_seconds": [
+        0,
+        5
+      ],
+      "first_frame": "F06A",
+      "last_frame": "F06B",
+      "voiceover": "因为他嘴里，住着一个人。",
+      "hook": "钻过针眼，进入嘴里的红丝绒房间",
+      "color": "金光过渡到深红与明黄",
+      "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. The camera pushes in with large amplitude at slow speed toward the stitched mouth, slips through a single glowing needle hole, brushing past enormous vermilion threads thick as ropes, and emerges inside a secret crimson velvet chamber hung with golden tassels. A thumb-sized woman puppet in marigold and emerald stands there with a lantern and turns to look back. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Breath and fabric up close, thread fibers brushing past, then a warm quiet room tone with a tiny lantern flame.\n\nnon_diegetic_music: N/A",
+      "accept": "穿过针眼的过程连贯；房间美得像剧院",
+      "retry_hint": "穿越断裂：在金光最亮处剪接两条"
+    },
+    {
+      "id": "S07",
+      "timeline": [
+        31,
+        37
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F07A",
+      "last_frame": null,
+      "voiceover": "喝汤先吹很久，怕烫着她。睡觉坐着睡，怕咽下去。",
+      "hook": "好笑又让人心疼的小心翼翼",
+      "color": "翠绿转深紫",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. The watchman blows on a steaming bowl of soup again and again with great care, cotton-wool steam curling away, then touches the surface with one fingertip to test it. [Shot 2] At 00:03.000, the camera cuts to a wide static shot of the same puppet sleeping bolt upright on a stool in a deep violet room, both hands gently holding his own chin so his mouth stays closed, golden light glowing softly through the stitches in rhythm with his breathing. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Soft careful blowing, a spoon touching a bowl; after the cut, slow sleepy breathing and a creaking stool.\n\nnon_diegetic_music: N/A",
+      "accept": "两个动作都看得懂；有一点好笑",
+      "retry_hint": "第二镜角色变样：拆成两条，各用一张首帧图"
+    },
+    {
+      "id": "S08",
+      "timeline": [
+        37,
+        44
+      ],
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "first_frame": "F08A",
+      "last_frame": null,
+      "voiceover": "巷子尽头有扇窗，每晚都亮着。里面的人，和他嘴里那个一模一样。",
+      "hook": "她的针停了一下：全片最重要的伏笔",
+      "color": "整片靛蓝里的一扇明黄",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. The watchman stands with his back to camera in the blue shadows, looking at the glowing marigold window where a woman puppet sits mending clothes by lamplight, drawing one long thread slowly upward. The camera pushes in with small amplitude at slow speed past his shoulder toward the window. He lowers his clapper and knocks it once, extremely softly. Inside, her needle pauses for a moment, then continues. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Needle passing through cloth, a long thread being drawn, one very soft knock of the clapper, then the needle pausing.\n\nnon_diegetic_music: N/A",
+      "accept": "针停顿的动作看得见；两人始终没有对视",
+      "retry_hint": "停顿不明显：加 her hand freezes in mid-air for a full second"
+    },
+    {
+      "id": "S09",
+      "timeline": [
+        44,
+        48
+      ],
+      "duration": 4,
+      "use_seconds": [
+        0,
+        4
+      ],
+      "first_frame": "F09A",
+      "last_frame": null,
+      "voiceover": "",
+      "hook": "火是活的丝线",
+      "color": "明黄被朱红吞没",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. A gust billows the marigold curtains. The tilting oil lamp falls over and its flame, made of vermilion and orange silk threads, spills across the table and races up the curtain, multiplying into hundreds of writhing glowing threads. The sleeping woman puppet does not wake. The camera shakes slightly. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: A sudden gust, the lamp toppling, then a fast crackling hiss like thousands of threads tearing.\n\nnon_diegetic_music: N/A",
+      "accept": "火是丝线质感，不是普通火焰",
+      "retry_hint": "变成真火：加 fire made entirely of silk thread, no realistic flames"
+    },
+    {
+      "id": "S10",
+      "timeline": [
+        48,
+        54
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F10A",
+      "last_frame": null,
+      "voiceover": "",
+      "hook": "丝线织成的火龙冲上夜空",
+      "color": "朱红火龙对撞群青夜空",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. A colossal dragon woven from millions of vermilion, orange and gold threads erupts from the window and coils up into the indigo sky, edges of the cloth city curling and glowing in its light. Below, the tiny watchman beats his clapper frantically with both arms. All the surrounding windows stay dark. The camera tilts up with large amplitude at fast speed to follow the dragon. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: A roaring storm of tearing silk, frantic wooden clapper blows swallowed by the roar, no one answering.\n\nnon_diegetic_music: N/A",
+      "accept": "火龙巨大，人渺小；周围窗户仍是黑的",
+      "retry_hint": "龙形不清：接受\"盘旋的火焰巨浪\"，不必强求龙头"
+    },
+    {
+      "id": "S11",
+      "timeline": [
+        54,
+        60
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F11A",
+      "last_frame": null,
+      "voiceover": "要喊，就得张嘴。张了嘴，她就没了。",
+      "hook": "隔着针脚，里外两只手贴在一起",
+      "color": "朱红火光与一点金",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. Extreme close-up of the watchman, vermilion firelight flickering in his button eyes. His trembling fingers touch the stitches on his mouth. The golden light behind the stitches dims, and the shadow of a tiny woman appears against it from inside, gently placing her palm on the stitches from the other side, exactly where his fingertip rests. He goes still. The camera pushes in with small amplitude at slow speed. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: The fire roar fades away as if underwater, a slow heartbeat, one tiny soft touch against cloth.\n\nnon_diegetic_music: N/A",
+      "accept": "小人的手影贴上针脚这一刻要看清",
+      "retry_hint": "手影不清：让影子放大，占针脚的三分之一"
+    },
+    {
+      "id": "S12",
+      "timeline": [
+        60,
+        66
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F12A",
+      "last_frame": "F12B",
+      "voiceover": "阿照——！",
+      "hook": "嘴上的线一根根崩断，光柱冲天（全片最高潮）",
+      "color": "金白光压倒一切颜色",
+      "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 6.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. The watchman throws his head back. The thick vermilion stitches across his mouth stretch and snap one after another, each break releasing a burst of golden-white light. After the last stitch breaks, everything holds still for half a second; then his mouth opens fully and a titanic pillar of light roars up into the sky, blowing back the flames, torn threads flying outward in slow motion. The camera starts close and pulls out with large amplitude at fast speed. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Threads snapping one by one like plucked strings, half a second of total silence, then an immense blast of air and light.\n\nnon_diegetic_music: N/A",
+      "accept": "线逐根断开；断完有半拍静止；光柱够大",
+      "retry_hint": "一下全断：拆成两条，S12a 只拍断线特写，S12b 只拍光柱"
+    },
+    {
+      "id": "S13",
+      "timeline": [
+        66,
+        72
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F13A",
+      "last_frame": "F13B",
+      "voiceover": "",
+      "hook": "金线飞蛾掠过，万家灯火像银河一样点亮",
+      "color": "金、珊瑚、翠绿、青绿全部绽放",
+      "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 6.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. The pillar of light bursts into millions of golden embroidered moths that stream over the city. Wherever they pass, windows light up one after another in a racing wave, gold, coral, emerald and turquoise, until the entire city blazes like a galaxy fallen to earth. In the foreground one last moth carries the faint outline of the tiny woman with her lantern; she looks back once and dissolves into golden thread. The camera trucks right with large amplitude at slow speed. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Millions of soft wings sweeping overhead, windows waking with quick warm chimes of light, distant doors opening, voices of a waking city without clear words.\n\nnon_diegetic_music: N/A",
+      "accept": "灯是一路亮过去的；小人回头的一瞬能看到",
+      "retry_hint": "小人看不清：单独出一条 4 秒特写插入"
+    },
+    {
+      "id": "S14",
+      "timeline": [
+        72,
+        77
+      ],
+      "duration": 5,
+      "use_seconds": [
+        0,
+        5
+      ],
+      "first_frame": "F14A",
+      "last_frame": null,
+      "voiceover": "",
+      "hook": "丝绸大河扑灭火海",
+      "color": "青绿、宝蓝对撞朱红，最后归于白",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. Hundreds of colorful puppets fling water from wooden buckets; the water is flowing turquoise and sapphire silk that joins in the air into one enormous river, sweeping over the vermilion thread-fire. Where silk meets fire, white cotton steam explodes and fills the lane until the frame is almost entirely white. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Rushing silk like a waterfall, a huge soft hiss as fire goes out, steam expanding into quiet.\n\nnon_diegetic_music: N/A",
+      "accept": "两种颜色正面相撞；结尾变白",
+      "retry_hint": "太乱：减少人物，只保留丝绸河流和火"
+    },
+    {
+      "id": "S15",
+      "timeline": [
+        77,
+        83
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F15A",
+      "last_frame": null,
+      "voiceover": "",
+      "hook": "第一次对视，雪一样的棉絮",
+      "color": "粉紫、浅金、白",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. Dawn. White cotton fluff falls like snow in the silent lane. The watchman stands with broken threads hanging from his dark, empty mouth. The woman puppet stands in the doorway with a coat over her shoulders, her own mouth neatly stitched. They look at each other for the first time. He lowers his head and closes his hand over his mouth. The camera remains static in a wide shot. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Near silence, soft fluff landing, one distant bird, a sleeve of cloth moving.\n\nnon_diegetic_music: N/A",
+      "accept": "安静；看得出他嘴里的光没了",
+      "retry_hint": "表情过多：加 no facial expression, only posture"
+    },
+    {
+      "id": "S16",
+      "timeline": [
+        83,
+        89
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F16A",
+      "last_frame": null,
+      "voiceover": "",
+      "hook": "她挑断自己的线，光漏了出来",
+      "color": "粉金晨光中亮起纯金",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. Close-up. The woman puppet takes the silver needle from her hair and calmly lifts the first vermilion stitch on her own mouth until the thread comes loose, painless, like undoing a hem. Then the second, then the third. With each loosened stitch a ray of golden light escapes and falls across her face and the drifting cotton. The camera pushes in with small amplitude at slow speed. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: A needle lifting thread, three soft plucks one after another, each followed by a faint warm shimmer.\n\nnon_diegetic_music: N/A",
+      "accept": "一针一针来，不急；看得到光漏出",
+      "retry_hint": "光太弱：后期加强，或加 bright beams"
+    },
+    {
+      "id": "S17",
+      "timeline": [
+        89,
+        96
+      ],
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "first_frame": "F17A",
+      "last_frame": "F17B",
+      "voiceover": "",
+      "hook": "原来她嘴里也有他，满墙都是她数过的梆子声",
+      "color": "明黄与金",
+      "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 7.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Epic Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from indigo tie-dye, vermilion brocade, marigold silk, emerald satin and embroidery thread, richly saturated colors with strong warm-cool contrast, monumental miniature sets, volumetric light, cinematic lighting and shallow depth of field, visible coarse stitches and fabric fibers, puppets have old buttons for eyes. The camera pushes in with large amplitude at slow speed toward her parted lips, passes through the loosened vermilion threads into the golden light, and arrives in a small marigold silk chamber whose walls are embroidered with countless tiny wooden clappers. A thumb-sized watchman puppet sits there hugging a little clapper. He looks up. In the final second he gently knocks it once. Movement has the slight tactile cadence of stop-motion but stays fluid. Mysterious, tender and awe-inspiring, never gory. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Threads brushing past, a warm quiet room, a long pause, then one tiny clear knock of a wooden clapper at the very end.\n\nnon_diegetic_music: N/A",
+      "accept": "小更夫抱着梆子一眼认得出；最后一敲后立刻黑屏",
+      "retry_hint": "认不出是他：让小人同样戴毡帽、系朱红腰带"
+    }
+  ],
+  "overlays": [
+    {
+      "time": [
+        16.8,
+        19.6
+      ],
+      "asset": "assets/系列名-身上有怪.png",
+      "position": "上方留白处，居中"
+    },
+    {
+      "time": [
+        17.2,
+        19.6
+      ],
+      "asset": "assets/片名-打更人.png",
+      "position": "系列名下方，居中，0.4 秒淡入"
+    }
+  ],
+  "voice": {
+    "style": "中年男声，像在灯下讲一个听来的老故事。低、近、慢，带一点笑意，不煽情，不播音腔。旁白在 44 秒后只剩一处，把空间让给画面。",
+    "lines": [
+      {
+        "clip": "S01",
+        "text": "古书里说，有个书生，能从嘴里吐出一个人。",
+        "direction": "平平地开讲，像真有其事"
+      },
+      {
+        "clip": "S02",
+        "text": "那个人嘴里，还藏着一个人。",
+        "direction": "压低一点，\"还\"字稍重"
+      },
+      {
+        "clip": "S03",
+        "text": "后来，这门本事失传了。人们只学会了藏，忘了怎么吐出来。",
+        "direction": "\"后来\"后停一拍；\"忘了怎么吐出来\"轻轻带过"
+      },
+      {
+        "clip": "S05",
+        "text": "城里有个打更的，三年没喊过一声。",
+        "direction": "陈述，不要神秘腔"
+      },
+      {
+        "clip": "S06",
+        "text": "因为他嘴里，住着一个人。",
+        "direction": "停半秒再说\"住着一个人\""
+      },
+      {
+        "clip": "S07",
+        "text": "喝汤先吹很久，怕烫着她。睡觉坐着睡，怕咽下去。",
+        "direction": "带一点笑意"
+      },
+      {
+        "clip": "S08",
+        "text": "巷子尽头有扇窗，每晚都亮着。里面的人，和他嘴里那个一模一样。",
+        "direction": "放慢，最后四个字很轻"
+      },
+      {
+        "clip": "S11",
+        "text": "要喊，就得张嘴。张了嘴，她就没了。",
+        "direction": "两句之间停一秒，几乎是气声"
+      },
+      {
+        "clip": "S12",
+        "text": "阿照——！",
+        "direction": "换成更夫本人：三年没说过话的沙哑嗓子，撕裂地喊，全片只喊这一声"
+      }
+    ]
+  },
+  "music": "纯器乐，电影配乐，融合东方民乐与管弦乐，无人声。0到9秒：大鼓、低音铜管和古筝琶音，神秘而宏大；9到16秒：弦乐层层推高，16秒收成一声磬；20到37秒：巴乌与拨弦，轻巧温柔；37到44秒：只剩一把二胡的长音；44到54秒：大鼓、唢呐、铜管急促推进；54到60秒：音乐几乎消失，只有心跳；60到62.5秒：完全静音；62.5到77秒：全乐队爆发，明亮壮阔；77到89秒：钢琴单音与箫；89到95秒：极轻的弦乐；95秒停止，只留一声梆子"
+}
