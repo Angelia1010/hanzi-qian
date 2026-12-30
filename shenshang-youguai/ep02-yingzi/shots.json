@@ -1,0 +1,627 @@
+{
+  "series": "身上有怪",
+  "episode": "02",
+  "title": "影子先回家",
+  "model": "MiniMax-H3",
+  "total_seconds": 101,
+  "style_zh": "东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印",
+  "style_en": "Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth.",
+  "references": [
+    {
+      "id": "REF-01",
+      "name": "阿远",
+      "prompt_zh": "角色设定图，正面、侧面、背面全身像。一个三十多岁的成年男性布偶，瘦，肩膀微微前倾，靛青色旧布工装，袖口磨毛，肩上一只灰布包袱，米白棉布的脸，两粒深棕色旧扣子做眼睛。素色背景。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "REF-02",
+      "name": "影子",
+      "prompt_zh": "角色设定图，正面、侧面全身像。一个由半透明深紫色薄纱做成的人形影子，轮廓和阿远完全一样，边缘磨出了毛边，右边袖口破了，胸口透出一点很小的金光，脚跟拖着几根松开的缝线。素色背景。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "REF-03",
+      "name": "妈妈",
+      "prompt_zh": "角色设定图，正面、侧面、背面全身像。一个六十多岁的成年女性布偶，花白丝线发髻，暗红色旧棉袄，袖口有补丁，手里拿着针线，两粒磨得发亮的黑扣子眼睛，微微低头。素色背景。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "REF-04",
+      "name": "落叶小路",
+      "prompt_zh": "场景设定图，一条没有人的小路，两边是高大的布树，满地赤铜色布落叶，右侧树缝外是宽阔的河，落日把河面照成碎金，天空紫红。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "REF-05",
+      "name": "家",
+      "prompt_zh": "场景设定图，河边一间很小的布房子，屋里一盏油灯，一张旧木桌，两张并排的矮凳，其中一张空着，门是旧木门，灯光金黄，窗外紫色的夜。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，画面中没有任何文字和水印。"
+    }
+  ],
+  "frames": [
+    {
+      "id": "F01A",
+      "file": "frames/F01A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01"
+      ],
+      "edit_from": null,
+      "prompt_zh": "极远景，紫红色的天空占满画面三分之二，一条宽阔的碎金色大河横在中间，一座细长的桥通向望不到的对岸，桥头站着小如米粒的阿远，影子短短地落在脚边。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F01B",
+      "file": "frames/F01B.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01"
+      ],
+      "edit_from": "F01A",
+      "prompt_zh": "同一构图，落日更低，阿远没有动，他的影子却被拉得极长，越过整座桥和大河，一直伸到遥远的对岸。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F02A",
+      "file": "frames/F02A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01",
+        "REF-02"
+      ],
+      "edit_from": null,
+      "prompt_zh": "低角度近景，阿远的一双旧布鞋，脚跟和深紫色薄纱影子之间缝着一排细密的针脚，逆光，紫红暮色。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F03A",
+      "file": "frames/F03A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-02"
+      ],
+      "edit_from": null,
+      "prompt_zh": "极远景，细长的桥横跨碎金色大河，深紫色薄纱影子骑着一辆同样是影子的旧自行车，独自往对岸去，倒影铺在河面，天空紫红，上方留出大片干净的天空。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F04A",
+      "file": "frames/F04A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-02",
+        "REF-04"
+      ],
+      "edit_from": null,
+      "prompt_zh": "满地赤铜色落叶的小路，两边高大的布树，影子骑着自行车从远处过来，右侧树缝里是洒满落日的河。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F05A",
+      "file": "frames/F05A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-02",
+        "REF-03",
+        "REF-05"
+      ],
+      "edit_from": null,
+      "prompt_zh": "小屋内，油灯金黄，妈妈坐在矮凳上低头补衣裳，旁边一张矮凳空着，门缝下透进一道深紫色的影子。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F06A",
+      "file": "frames/F06A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-02",
+        "REF-03"
+      ],
+      "edit_from": null,
+      "prompt_zh": "近景，桌上的油灯，妈妈布满针脚的手扶着灯座，旁边是影子放在膝上的手，袖口破了毛边。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F07A",
+      "file": "frames/F07A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01",
+        "REF-02"
+      ],
+      "edit_from": null,
+      "prompt_zh": "清晨，冷青色的大城工坊小屋，阿远坐在床沿，低头看脚下的影子，影子的袖口上多了一小排金色针脚。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F08A",
+      "file": "frames/F08A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01"
+      ],
+      "edit_from": null,
+      "prompt_zh": "黄昏的桥头，阿远背着包袱的背影，一只脚已经踏上桥板，对岸极远处有一点金色灯光，身后是冷青色的大城。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F09A",
+      "file": "frames/F09A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-02",
+        "REF-03",
+        "REF-05"
+      ],
+      "edit_from": null,
+      "prompt_zh": "深夜小屋，油灯将尽，妈妈趴在桌上睡着了，手里还捏着针线，手轻轻搭在影子的袖子上，影子坐着，微微侧身看她。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F10A",
+      "file": "frames/F10A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-02",
+        "REF-03"
+      ],
+      "edit_from": null,
+      "prompt_zh": "特写，妈妈苍老的布手搭在深紫色薄纱袖子上，袖口是金色针脚，窗外晨光照进来。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F11A",
+      "file": "frames/F11A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01"
+      ],
+      "edit_from": null,
+      "prompt_zh": "大城的清晨街道，很多布偶走过，每个人脚下都有长长的影子，只有阿远站在街中间，脚下空空的，他低头看着自己的脚。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F12A",
+      "file": "frames/F12A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01",
+        "REF-04"
+      ],
+      "edit_from": null,
+      "prompt_zh": "落叶小路，紫红色的天，河面碎金，阿远骑着旧自行车的背影，很小，前方的路和落叶一直铺到天边。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F12B",
+      "file": "frames/F12B.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01",
+        "REF-04"
+      ],
+      "edit_from": "F12A",
+      "prompt_zh": "同一条路，阿远骑在画面中央，身后赤铜色落叶被车轮带起，像海浪一样高高扬起，漫天飞舞，落日就在路的尽头。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F13A",
+      "file": "frames/F13A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01",
+        "REF-02",
+        "REF-03",
+        "REF-05"
+      ],
+      "edit_from": null,
+      "prompt_zh": "夜里，小屋旧木门外，阿远的背影，一只手抬起正要敲门，停在半空；门留着一道缝，金色灯光漏在他身上，从门缝里能看见妈妈和坐在凳子上的紫色影子。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F14A",
+      "file": "frames/F14A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01",
+        "REF-03",
+        "REF-05"
+      ],
+      "edit_from": null,
+      "prompt_zh": "屋内看向门口，妈妈低着头在前景缝东西，没有抬头，门缝里露出阿远半个身影。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F15A",
+      "file": "frames/F15A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01",
+        "REF-02",
+        "REF-03"
+      ],
+      "edit_from": null,
+      "prompt_zh": "近景，两张矮凳并排，阿远坐在凳子上，影子重新铺在他脚下，妈妈弯着腰，用金线把影子缝回他的脚跟。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F16A",
+      "file": "frames/F16A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-05"
+      ],
+      "edit_from": null,
+      "prompt_zh": "极远景，辽阔的紫色夜空和大河，河边一间很小的房子，一扇金黄的窗，窗里并排坐着两个人的剪影，屋前靠着一辆旧自行车，满地落叶。东方织物奇幻电影画面，手工布偶定格动画质感，整个世界由布和线缝制而成，紫红色的暮光天空是大片渐变丝绸，河流是碎金绸缎，落叶是赤铜色布片，色彩浓郁而统一，天地极其辽阔，人物很小，电影级逆光与体积光，粗针脚和布料纤维清晰可见，布偶的眼睛是旧扣子，嘴是一道简单的绣线，没有夸张表情，动作克制，安静、温柔、辽阔，竖屏9:16，下方五分之一不放重要内容，画面中没有任何文字和水印。"
+    }
+  ],
+  "clips": [
+    {
+      "id": "Y01",
+      "timeline": [
+        0,
+        7
+      ],
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "first_frame": "F01A",
+      "last_frame": "F01B",
+      "voiceover": "古书里说，有个姑娘，身子病在家里，魂却走了很远的路。",
+      "hook": "影子越过整条大河，人一动没动",
+      "color": "紫红天、碎金河",
+      "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 7.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth. An extreme wide shot under an immense violet-crimson silk sky. A man no bigger than a grain of rice stands at the end of a long narrow bridge over a wide golden river. As the sun sinks, his shadow stretches longer and longer, crossing the whole bridge and the river until it touches the far shore, while he himself does not move. The camera pulls out with small amplitude at slow speed. Movement has the slight tactile cadence of stop-motion but stays fluid. Gestures are small and restrained, no exaggerated expressions. Quiet, tender and vast. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Wide open wind over a great river, water moving softly, silk rippling very far away.\n\nnon_diegetic_music: N/A",
+      "accept": "天地极大，人极小；影子一直伸到对岸",
+      "retry_hint": "影子变形：先出 F01B，再用首尾帧控制"
+    },
+    {
+      "id": "Y02",
+      "timeline": [
+        7,
+        14
+      ],
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "first_frame": "F02A",
+      "last_frame": null,
+      "voiceover": "后来的人，反过来了。人在外面，影子天天往家走。",
+      "hook": "脚跟上的线自己松开，影子站了起来",
+      "color": "暮紫与一点金",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth. Low close-up of the man's worn cloth shoes. The row of stitches joining his heels to his gauze shadow loosens by itself, one stitch after another, slipping free without a sound. The violet shadow lifts off the ground like a sheet of thin silk, slowly stands up behind him and takes his shape, a tiny golden glow in its chest. The man, unaware, picks up his bundle and walks away out of frame. The shadow turns the other way. Movement has the slight tactile cadence of stop-motion but stays fluid. Gestures are small and restrained, no exaggerated expressions. Quiet, tender and vast. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Tiny threads slipping out of cloth one by one, a breath of thin silk lifting, footsteps walking away.\n\nnon_diegetic_music: N/A",
+      "accept": "针脚松开看得清；影子和人走向相反方向",
+      "retry_hint": "影子站起来像鬼：加 gentle, like a tired person getting up"
+    },
+    {
+      "id": "Y03",
+      "timeline": [
+        14,
+        20
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F03A",
+      "last_frame": null,
+      "voiceover": "",
+      "hook": "影子骑车过河（片名在此出现）",
+      "color": "紫红、碎金",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth. Extreme wide side view. The violet shadow rides a shadow bicycle alone across the long bridge above the golden river, very small under the enormous sky, its coat hem fluttering. A flock of paper-thin cloth birds passes far above. The camera trucks alongside slowly with small amplitude. Large clean sky above. Movement has the slight tactile cadence of stop-motion but stays fluid. Gestures are small and restrained, no exaggerated expressions. Quiet, tender and vast. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Only wind and distant water. No bicycle sound at all.\n\nnon_diegetic_music: N/A",
+      "accept": "孤单但不凄惨；上方留白放片名",
+      "retry_hint": "车轮变形：改成更远的景"
+    },
+    {
+      "id": "Y04",
+      "timeline": [
+        20,
+        26
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F04A",
+      "last_frame": null,
+      "voiceover": "它骑得很快。压过落叶，没有一点声音。",
+      "hook": "车轮压过落叶，叶子一动不动",
+      "color": "赤铜、碎金、紫",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth. The shadow rides down a narrow road lined with tall cloth trees, copper fabric leaves covering the ground, sunset glittering on the river through the trunks. The wheels pass right over the leaves but not a single leaf moves or crumples. One falling leaf drifts straight through its body. The camera remains static at ground level as it rides past. Movement has the slight tactile cadence of stop-motion but stays fluid. Gestures are small and restrained, no exaggerated expressions. Quiet, tender and vast. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Near silence: faint wind in trees and a far river. The wheels passing over leaves make absolutely no sound.\n\nnon_diegetic_music: N/A",
+      "accept": "叶子确实没有动；一片叶子穿过影子",
+      "retry_hint": "叶子动了：加 the leaves stay perfectly still"
+    },
+    {
+      "id": "Y05",
+      "timeline": [
+        26,
+        33
+      ],
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "first_frame": "F05A",
+      "last_frame": null,
+      "voiceover": "妈妈在灯下补衣裳，旁边空着一张凳子。它就坐下。",
+      "hook": "影子从门缝进来，坐在空凳子上",
+      "color": "金黄灯光包着一团紫",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth. Inside a tiny house lit by one oil lamp, an elderly mother sits mending clothes with her head lowered, an empty low stool beside her. A violet shadow slides in under the closed door, rises, and quietly sits down on the empty stool next to her, hands on its knees, like a son just home. She keeps sewing and does not look up. The camera remains static. Movement has the slight tactile cadence of stop-motion but stays fluid. Gestures are small and restrained, no exaggerated expressions. Quiet, tender and vast. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: A needle passing through cloth, a long thread being drawn, the small hum of an oil lamp.\n\nnon_diegetic_music: N/A",
+      "accept": "影子坐姿像个疲惫的儿子；妈妈没有抬头",
+      "retry_hint": "影子太吓人：调淡，胸口金光加强"
+    },
+    {
+      "id": "Y06",
+      "timeline": [
+        33,
+        39
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F06A",
+      "last_frame": null,
+      "voiceover": "",
+      "hook": "她把灯往旁边挪了挪：原来她一直知道",
+      "color": "金线缝在紫纱上",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth. Without looking up, the mother gently pushes the oil lamp a little closer to the empty-looking stool, and the shadow becomes darker and clearer in the light. [Shot 2] At 00:03.000, the camera cuts to a close-up of her old cloth hands taking the frayed violet sleeve of the shadow and beginning to mend it with glowing golden thread, unhurried, one stitch, then another. The shadow keeps perfectly still, its head slightly bowed. Movement has the slight tactile cadence of stop-motion but stays fluid. Gestures are small and restrained, no exaggerated expressions. Quiet, tender and vast. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: The lamp base sliding softly on wood; then needle and thread, slow and even.\n\nnon_diegetic_music: N/A",
+      "accept": "挪灯的动作看得懂；补的是影子的袖子",
+      "retry_hint": "两个动作挤在一起：拆成两条"
+    },
+    {
+      "id": "Y07",
+      "timeline": [
+        39,
+        45
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F07A",
+      "last_frame": null,
+      "voiceover": "天亮前，影子回来了。破了的袖口，不知被谁缝好了。",
+      "hook": "他摸到影子上的金色针脚",
+      "color": "冷青里一小排金",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth. Cold teal dawn in a cramped workshop room. The shadow slips back under the man's feet and its loose threads fasten themselves to his heels. He sits on the edge of the bed, notices a small row of golden stitches on the sleeve of his shadow on the floor, bends down and touches it with one fingertip. He stays like that. The camera pushes in with small amplitude at slow speed. Movement has the slight tactile cadence of stop-motion but stays fluid. Gestures are small and restrained, no exaggerated expressions. Quiet, tender and vast. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Distant morning noise of a big city, threads fastening, one fingertip brushing the floor.\n\nnon_diegetic_music: N/A",
+      "accept": "金线看得清；他停住的那一下很轻",
+      "retry_hint": "看不清针脚：给一个 2 秒特写"
+    },
+    {
+      "id": "Y08",
+      "timeline": [
+        45,
+        51
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F08A",
+      "last_frame": null,
+      "voiceover": "他总说，忙完这阵，就回。",
+      "hook": "踏上去的脚，又收了回来",
+      "color": "左冷青，右紫红",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth. Seen from behind, the man stands at the bridge with his bundle on his shoulder, one foot already on the first plank. Across the endless river there is one speck of golden light. He looks at it. Behind him the teal city hums. Slowly he takes his foot back, shifts the bundle on his shoulder, and turns around. The camera remains static. Movement has the slight tactile cadence of stop-motion but stays fluid. Gestures are small and restrained, no exaggerated expressions. Quiet, tender and vast. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Wind over the river, one creak of the bridge plank, then the city hum returning.\n\nnon_diegetic_music: N/A",
+      "accept": "收脚的动作慢而清楚；全程背影",
+      "retry_hint": "动作不清：加 he withdraws his foot from the plank"
+    },
+    {
+      "id": "Y09",
+      "timeline": [
+        51,
+        58
+      ],
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "first_frame": "F09A",
+      "last_frame": null,
+      "voiceover": "那天夜里，她缝着缝着睡着了，手搭在影子的袖子上。",
+      "hook": "它要走了，袖子上有一只手",
+      "color": "将尽的金，渐白的紫",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth. Late night, the lamp burning low. The mother has fallen asleep over the table, needle still between her fingers, her hand resting on the sleeve of the shadow beside her. Outside the window the violet sky slowly begins to pale. The shadow half rises to leave, as it does every dawn, then sees her hand on its sleeve and stops. The camera remains static. Movement has the slight tactile cadence of stop-motion but stays fluid. Gestures are small and restrained, no exaggerated expressions. Quiet, tender and vast. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Slow sleeping breath, the lamp flickering low, one far rooster just before dawn.\n\nnon_diegetic_music: N/A",
+      "accept": "起身又停住，看得出犹豫",
+      "retry_hint": "犹豫不明显：加 it freezes halfway up"
+    },
+    {
+      "id": "Y10",
+      "timeline": [
+        58,
+        62
+      ],
+      "duration": 4,
+      "use_seconds": [
+        0,
+        4
+      ],
+      "first_frame": "F10A",
+      "last_frame": null,
+      "voiceover": "影子没舍得抽出来。",
+      "hook": "全片最轻的一个动作",
+      "color": "金与淡紫",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth. Extreme close-up of the old cloth hand resting on the thin violet sleeve with golden stitches. Morning light creeps across the table toward them. The sleeve tenses slightly as if to slip away, then relaxes and stays. The shadow quietly sits back down. The camera pushes in with small amplitude at slow speed. Movement has the slight tactile cadence of stop-motion but stays fluid. Gestures are small and restrained, no exaggerated expressions. Quiet, tender and vast. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Almost nothing: one breath, one tiny rustle of thin silk settling.\n\nnon_diegetic_music: N/A",
+      "accept": "袖子一紧一松，看得到",
+      "retry_hint": "动作看不出：接受静帧加晨光移动"
+    },
+    {
+      "id": "Y11",
+      "timeline": [
+        62,
+        67
+      ],
+      "duration": 5,
+      "use_seconds": [
+        0,
+        5
+      ],
+      "first_frame": "F11A",
+      "last_frame": null,
+      "voiceover": "",
+      "hook": "满街的人都有影子，只有他没有",
+      "color": "冷青与白",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth. A bright teal city street at morning. Many cloth puppets hurry past, every one of them trailing a long shadow. In the middle the man stands still, looking down at his feet: there is no shadow at all, only a few loose threads on his heels. He lifts one foot, looks, puts it down. Then he turns to face the far river. The camera pulls out with small amplitude at slow speed. Movement has the slight tactile cadence of stop-motion but stays fluid. Gestures are small and restrained, no exaggerated expressions. Quiet, tender and vast. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Busy footsteps of a crowd that gradually fade away until only wind is left.\n\nnon_diegetic_music: N/A",
+      "accept": "一眼看出他没有影子",
+      "retry_hint": "他有影子：后期擦除；先保证首帧图里没有"
+    },
+    {
+      "id": "Y12",
+      "timeline": [
+        67,
+        74
+      ],
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "first_frame": "F12A",
+      "last_frame": "F12B",
+      "voiceover": "",
+      "hook": "落叶像海浪一样扬起来，这一次，有声音了",
+      "color": "赤铜、紫红、碎金全部绽放",
+      "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 7.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth. The man himself rides an old bicycle down the leaf-covered road toward the sunset. This time every leaf answers: they crackle, leap and swirl behind his wheels, rising higher and higher until the whole road becomes a surging copper sea of leaves under the vast crimson-violet sky, river light flashing between the trees. He stands up on the pedals and rides faster. The camera follows from behind and slowly pedestals up with large amplitude. Movement has the slight tactile cadence of stop-motion but stays fluid. Gestures are small and restrained, no exaggerated expressions. Quiet, tender and vast. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Bicycle tires crushing dry leaves, loud, crisp and close, small stones popping under the wheels, chain ticking, wind growing, the wide river beside the road.\n\nnon_diegetic_music: N/A",
+      "accept": "叶子的动静和 Y04 形成强烈对比；画面辽阔",
+      "retry_hint": "叶浪不够大：F12B 里加强，或再拍一条侧面"
+    },
+    {
+      "id": "Y13",
+      "timeline": [
+        74,
+        82
+      ],
+      "duration": 8,
+      "use_seconds": [
+        0,
+        8
+      ],
+      "first_frame": "F13A",
+      "last_frame": null,
+      "voiceover": "",
+      "hook": "手停在半空，8 秒，全片最重的一笔",
+      "color": "一道金光切开紫夜",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth. Night. The man stands at the old wooden door, one hand raised to knock, stopped in mid-air. Through the narrow gap golden light falls on him; inside, his mother is sewing beside his own shadow sitting on the stool. His hand does not move. A copper leaf slides off his shoulder. His fingers curl slowly, and the hand begins to lower. The camera remains completely static. Movement has the slight tactile cadence of stop-motion but stays fluid. Gestures are small and restrained, no exaggerated expressions. Quiet, tender and vast. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: His breath still fast from riding, slowly settling. Needle and thread from inside the room. A leaf touching the ground. No other sound.\n\nnon_diegetic_music: N/A",
+      "accept": "手停住不动，至少 5 秒；然后慢慢放下",
+      "retry_hint": "动作太多：删掉手放下，只保留停住"
+    },
+    {
+      "id": "Y14",
+      "timeline": [
+        82,
+        88
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F14A",
+      "last_frame": null,
+      "voiceover": "进来吧，影子都到了。",
+      "hook": "她头也没抬，拍了拍凳子",
+      "color": "满屋金黄",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth. From inside the room. The mother in the foreground keeps sewing and does not look up. She reaches out one hand and lightly pats the stool beside her twice, then goes back to her needle. In the background the door slowly opens and the man stands in the doorway with leaves on his shoulders. The camera remains static. Movement has the slight tactile cadence of stop-motion but stays fluid. Gestures are small and restrained, no exaggerated expressions. Quiet, tender and vast. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Needle through cloth, two soft pats on a wooden stool, then an old door opening.\n\nnon_diegetic_music: N/A",
+      "accept": "妈妈始终没有抬头；拍两下凳子",
+      "retry_hint": "台词不要让 H3 说，单独配音"
+    },
+    {
+      "id": "Y15",
+      "timeline": [
+        88,
+        94
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F15A",
+      "last_frame": null,
+      "voiceover": "",
+      "hook": "她把影子缝回他脚上，咬断线头",
+      "color": "金线、暗红、深紫",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth. The man sits on the low stool. The violet shadow slides off it and settles beneath his feet. The mother bends down and sews it back onto the heels of his shoes with golden thread, three calm stitches, then leans in and bites off the thread. He looks at the top of her gray head and does not move. The camera pushes in with small amplitude at slow speed. Movement has the slight tactile cadence of stop-motion but stays fluid. Gestures are small and restrained, no exaggerated expressions. Quiet, tender and vast. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Three stitches through shoe cloth, a pause, the small snap of thread being bitten off.\n\nnon_diegetic_music: N/A",
+      "accept": "三针，不急；咬线的动作自然",
+      "retry_hint": "咬线变形：改成剪刀剪断"
+    },
+    {
+      "id": "Y16",
+      "timeline": [
+        94,
+        101
+      ],
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "first_frame": "F16A",
+      "last_frame": null,
+      "voiceover": "",
+      "hook": "无边的夜里，一粒金色的窗",
+      "color": "深紫、暗金、一点亮金",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Eastern textile-fantasy film, handcrafted fabric-puppet stop-motion, an entire world sewn from cloth and thread, a vast violet-crimson dusk sky of gradient silk, a river of glittering gold satin, copper-colored fabric leaves, rich unified color, immense landscapes with small figures, cinematic backlight and volumetric light, visible stitches and fabric fibers, puppets have old buttons for eyes and a simple embroidered line for a mouth. Extreme wide shot of the immense violet night, the wide dark-gold river, and one tiny house with a single golden window. In the window two small silhouettes sit side by side; one is sewing. An old bicycle leans outside among fallen leaves. The camera pulls out very slowly with large amplitude until the window is a single golden dot under the endless sky. A leaf lands on the bicycle seat. Movement has the slight tactile cadence of stop-motion but stays fluid. Gestures are small and restrained, no exaggerated expressions. Quiet, tender and vast. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Wind in leaves, the river, one faint thread being drawn. At the very end, far away, two hollow knocks of a wooden night-watch clapper.\n\nnon_diegetic_music: N/A",
+      "accept": "窗里是两个人；最后远处两声梆子，是上一集的更夫",
+      "retry_hint": "梆子声没有出来：后期补"
+    }
+  ],
+  "overlays": [
+    {
+      "time": [
+        14.8,
+        19.4
+      ],
+      "asset": "assets/系列名-身上有怪.png",
+      "position": "上方留白处，居中"
+    },
+    {
+      "time": [
+        15.2,
+        19.4
+      ],
+      "asset": "assets/片名-影子先回家.png",
+      "position": "系列名下方，居中，0.4 秒淡入"
+    }
+  ],
+  "voice": {
+    "style": "和第 1 集同一个声音：中年男声，像在灯下讲一个听来的老故事。低、近、慢，不煽情，不播音腔。62 秒以后没有旁白，只剩妈妈的一句话。",
+    "lines": [
+      {
+        "clip": "Y01",
+        "text": "古书里说，有个姑娘，身子病在家里，魂却走了很远的路。",
+        "direction": "平平地开讲"
+      },
+      {
+        "clip": "Y02",
+        "text": "后来的人，反过来了。人在外面，影子天天往家走。",
+        "direction": "\"反过来了\"后停一拍，后半句放慢"
+      },
+      {
+        "clip": "Y04",
+        "text": "它骑得很快。压过落叶，没有一点声音。",
+        "direction": "前半句轻快，后半句放轻"
+      },
+      {
+        "clip": "Y05",
+        "text": "妈妈在灯下补衣裳，旁边空着一张凳子。它就坐下。",
+        "direction": "像在说一件每天都发生的事"
+      },
+      {
+        "clip": "Y07",
+        "text": "天亮前，影子回来了。破了的袖口，不知被谁缝好了。",
+        "direction": "\"不知被谁\"轻轻带过，不要强调"
+      },
+      {
+        "clip": "Y08",
+        "text": "他总说，忙完这阵，就回。",
+        "direction": "学他平常说话的口气，随口一说"
+      },
+      {
+        "clip": "Y09",
+        "text": "那天夜里，她缝着缝着睡着了，手搭在影子的袖子上。",
+        "direction": "很慢"
+      },
+      {
+        "clip": "Y10",
+        "text": "影子没舍得抽出来。",
+        "direction": "几乎是气声"
+      },
+      {
+        "clip": "Y14",
+        "text": "进来吧，影子都到了。",
+        "direction": "换成妈妈：六十多岁，带一点乡音，随口一说，像他昨天才出门。不哽咽，不激动"
+      }
+    ]
+  },
+  "music": "纯器乐，无人声，音色只用箫、二胡、钢琴单音和低音弦乐。0到20秒：辽阔的低音弦乐铺底，箫一句长音；20到26秒：全部停下，留出安静；26到45秒：很轻的钢琴单音；45到62秒：二胡低声部，越来越少；62到67秒：静；67到74秒：弦乐全部展开，全片唯一一次放开，明亮、向前，音量让位于车轮压落叶的声音；74到88秒：完全没有音乐；88到101秒：钢琴回到开头那句旋律，比开头慢，最后一个音不收尾，停在两声梆子之前"
+}
