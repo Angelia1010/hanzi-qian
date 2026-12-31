@@ -1,0 +1,1105 @@
+{
+  "series": "身上有怪",
+  "episode": "02",
+  "title": "不累",
+  "model": "MiniMax-H3",
+  "aspect": "21:9",
+  "fps": 24,
+  "total_seconds": 198,
+  "style_zh": "院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印",
+  "style_en": "Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight.",
+  "references": [
+    {
+      "id": "REF-01",
+      "name": "她",
+      "prompt_zh": "角色设定图，同一位女性的正面、侧面、背面全身像，加三个表情特写。三十岁出头的中国女性，自然耐看的好看，大而有神的眼睛，眼神温柔清亮，眼下有淡淡的青色，乌黑长发垂到胸前，几缕碎发，五官柔和，素颜，朱红色旧长外套，其中一颗扣子是琥珀色，其余是黑色，斜挎旧帆布包，身体微微前倾。三个表情：带着习惯性微笑，眼睛却是疲惫的；独自走神时的安静；笑容消失、眼眶微红、终于承认累。接近真人的写实比例，不要尖下巴和网红脸。米白色背景。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "REF-02",
+      "name": "母亲",
+      "prompt_zh": "角色设定图，正面、侧面、背面全身像，加一张双手特写。六十多岁的中国女性，个子矮，背微驼，花白短发，暗红色旧毛衣，其中少了一颗扣子，剩下的扣子是琥珀色，深色围裙，眼睛和女儿很像，双手关节粗大，手背有细小裂口。米白色背景。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "REF-03",
+      "name": "巨兽",
+      "prompt_zh": "角色设定图，正面、侧面全身像，加一张脸部特写，旁边放一个很小的人作比例。一头像山一样巨大的温顺巨兽，形似老牛但没有角，灰褐色长毛垂到地面，宽大的脸，疲惫温柔、睁着闭不上的琥珀色大眼睛。背上像地层一样堆叠：最底层是一张长进毛里的旧课桌，亮着小台灯，桌侧刻着一个歪歪扭扭的小太阳；肋间嵌着一格格发蓝白光的办公楼窗户；背脊上压着一整栋旧居民楼，只有一扇窗亮着暖光；楼顶是冒热气的灶台和两把旧藤椅；最高处是一张小床，被子下有一个小小的隆起。米白色背景。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "REF-04",
+      "name": "孩子",
+      "prompt_zh": "角色设定图，正面、侧面全身像。五岁左右的中国小女孩，浅黄色旧睡衣，头发有点乱，眼睛和她妈妈一样大。米白色背景。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "REF-05",
+      "name": "蝜蝂",
+      "prompt_zh": "角色设定图，侧面和正面特写。一只指甲盖大小的黑褐色小甲虫，背甲粗糙，六条细腿，两根短触角，背上驮着比自己高五倍的一摞东西：落叶、小石子、贝壳、草籽、一粒纽扣。神态认真。米白色背景。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "REF-06",
+      "name": "跨江大桥",
+      "prompt_zh": "场景设定图，一座望不到头的旧跨江大桥，铁栏杆，稀疏的路灯，宽阔的江，对岸是城市灯火，紫红色暮色与深靛夜色各一张。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "REF-07",
+      "name": "老厨房",
+      "prompt_zh": "场景设定图，一间窄小的老房子，饭桌连着厨房，一盏暖黄吊灯，旧木桌椅，灶台，斑驳的白墙，窗外是深靛色的夜。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    }
+  ],
+  "frames": [
+    {
+      "id": "F01A",
+      "file": "frames/F01A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-05"
+      ],
+      "edit_from": null,
+      "prompt_zh": "金色荒原铺满整个银幕，地平线极低，血红色落日巨大，一只小甲虫驮着比自己高五倍的东西，剪影，正从左向右爬行，小如一粒米。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F02A",
+      "file": "frames/F02A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-05"
+      ],
+      "edit_from": null,
+      "prompt_zh": "贴地微距，小甲虫仰着头，正把一片枯叶往背上摞，背上已有石子、贝壳、草籽和一粒琥珀色纽扣，落日逆光，背景虚化。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F03A",
+      "file": "frames/F03A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-05"
+      ],
+      "edit_from": null,
+      "prompt_zh": "一只巨大的人手从银幕上方伸下来，轻轻捏起小甲虫背上的石子，小甲虫在巨手的阴影里，落日金光。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F04A",
+      "file": "frames/F04A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-05"
+      ],
+      "edit_from": null,
+      "prompt_zh": "大远景，小甲虫倒在荒原中央，背上的东西仍然没有散，落日只剩一线，天空由金转为紫红。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F05A",
+      "file": "frames/F05A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01",
+        "REF-06"
+      ],
+      "edit_from": null,
+      "prompt_zh": "紫红色的辽阔黄昏，望不到头的跨江大桥横贯银幕，她从左侧走来，小小的朱红色身影，长发被江风吹起，前景是虚化的铁栏杆，桥的另一头是浓雾，上方大片干净天空。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F06A",
+      "file": "frames/F06A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01"
+      ],
+      "edit_from": null,
+      "prompt_zh": "深夜空旷的办公室，蓝白色灯光一格格，她独自坐在桌前，屏幕的冷光照着脸，嘴角带着习惯性的笑，桌上一杯水，门口有同事离开的背影。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F07A",
+      "file": "frames/F07A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01"
+      ],
+      "edit_from": null,
+      "prompt_zh": "夜里的地铁车厢，她站在车门边，玻璃上映出她的脸，窗外是飞驰而过的高楼灯火，车厢空荡。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F08A",
+      "file": "frames/F08A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01",
+        "REF-04"
+      ],
+      "edit_from": null,
+      "prompt_zh": "昏暗的小房间，一盏小夜灯，孩子躺在小床上望着坐在床边的她，她俯身掖被子，长发垂下，窗外是深靛色的夜。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F09A",
+      "file": "frames/F09A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01",
+        "REF-02",
+        "REF-07"
+      ],
+      "edit_from": null,
+      "prompt_zh": "老厨房饭桌，一盏暖黄吊灯是唯一光源，母亲低头缝衣服，她站在桌边脱外套，两人中间隔着整张桌子，大半个画面沉在黑暗里。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F10A",
+      "file": "frames/F10A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01",
+        "REF-03",
+        "REF-06"
+      ],
+      "edit_from": null,
+      "prompt_zh": "清晨到夜晚交替的跨江大桥，她在画面中间快步走，朱红外套，长发向后飞，身后的浓雾里隐约有一座山一样的黑影。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F11A",
+      "file": "frames/F11A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01",
+        "REF-06"
+      ],
+      "edit_from": null,
+      "prompt_zh": "深夜空无一人的大桥，路灯稀疏，她独自走在桥中央，侧影，长发向后，身后是完全的黑暗。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F12A",
+      "file": "frames/F12A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01"
+      ],
+      "edit_from": null,
+      "prompt_zh": "她慢慢回过头的脸部特写，大眼睛，长发凌乱，琥珀色的光从下方和侧面照亮她的脸，背景漆黑。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F13A",
+      "file": "frames/F13A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01",
+        "REF-03"
+      ],
+      "edit_from": null,
+      "prompt_zh": "极低角度，巨兽疲惫的大脸占据银幕，琥珀色眼睛睁着，长毛垂到桥面，她是画面底部一个很小的背影。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F13B",
+      "file": "frames/F13B.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01",
+        "REF-03"
+      ],
+      "edit_from": "F13A",
+      "prompt_zh": "同一巨兽的全貌，高耸如山，背上层层堆叠：课桌与小台灯、蓝白色办公楼窗格、一整栋旧居民楼、灶台与两把藤椅、最高处一张小床，几乎碰到云，桥在它脚下细得像线，深靛夜空。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F14A",
+      "file": "frames/F14A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01",
+        "REF-03"
+      ],
+      "edit_from": null,
+      "prompt_zh": "宽银幕侧面，巨兽低下巨大的头，鼻子几乎碰到桥面，她站在它面前，只有它的眼睛那么高，两者对视，路灯是唯一的光。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F15A",
+      "file": "frames/F15A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01",
+        "REF-03"
+      ],
+      "edit_from": null,
+      "prompt_zh": "近景，她的手抚过旧课桌的边缘，桌侧刻着一个歪歪扭扭的小太阳，小台灯照着她的侧脸，周围是灰褐色的长毛。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F16A",
+      "file": "frames/F16A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01",
+        "REF-03",
+        "REF-06"
+      ],
+      "edit_from": null,
+      "prompt_zh": "大远景，巨兽站在桥上，背上办公楼的蓝白窗格正在熄灭，第一批纸张刚刚飞起，深靛夜空。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F16B",
+      "file": "frames/F16B.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01",
+        "REF-03",
+        "REF-06"
+      ],
+      "edit_from": "F16A",
+      "prompt_zh": "同一构图，成千上万张纸像白色鸟群飞满整个夜空，掠过江面，居民楼已落在远处江岸融进城市灯火，巨兽背上只剩灶台、藤椅和小床，天边泛起紫红。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F17A",
+      "file": "frames/F17A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01",
+        "REF-03",
+        "REF-04"
+      ],
+      "edit_from": null,
+      "prompt_zh": "巨兽趴下，把头转向背上，小心护着那张小床，她站在它的肩膀旁，向小床伸出双手，天边一线紫红。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F18A",
+      "file": "frames/F18A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01",
+        "REF-03",
+        "REF-04",
+        "REF-06"
+      ],
+      "edit_from": null,
+      "prompt_zh": "高空俯拍，长长的大桥横贯银幕，桥中央巨兽侧躺，她抱着孩子靠在它身上睡着，长发散在它的毛上，它的影子像一大片树荫，江面晨光紫红与金。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F19A",
+      "file": "frames/F19A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01",
+        "REF-02",
+        "REF-07"
+      ],
+      "edit_from": null,
+      "prompt_zh": "老厨房门口，她站在门框里，身后是夜，屋里吊灯的暖光照着半张脸，长发披在肩上，前景是母亲低头缝衣服的虚化侧影。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F20A",
+      "file": "frames/F20A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-02"
+      ],
+      "edit_from": null,
+      "prompt_zh": "母亲双手特写，捏着针停在半空，线绷着，暗红毛衣上少一颗扣子的地方露出线头，吊灯暖光。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F21A",
+      "file": "frames/F21A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01",
+        "REF-02",
+        "REF-07"
+      ],
+      "edit_from": null,
+      "prompt_zh": "从饭厅看向厨房，母亲的背影，一只手按在后腰上，灶火刚刚点燃，火光是唯一的光源，她坐在桌边的侧影在前景暗处。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F22A",
+      "file": "frames/F22A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-02",
+        "REF-07"
+      ],
+      "edit_from": null,
+      "prompt_zh": "厨房白墙，灶火把母亲的影子投在墙上，影子和真人差不多大，墙的上半部是暗的。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F22B",
+      "file": "frames/F22B.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-02",
+        "REF-03",
+        "REF-07"
+      ],
+      "edit_from": "F22A",
+      "prompt_zh": "同一面墙，火光变亮，母亲的影子背后显出一头巨兽的影子，背上的东西层层叠叠一直顶到房梁，最高处是一张小课桌的影子，桌上一盏小台灯，桌侧透出一个歪歪扭扭的小太阳。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    },
+    {
+      "id": "F23A",
+      "file": "frames/F23A.png",
+      "size": "2520x1080",
+      "references": [
+        "REF-01",
+        "REF-02",
+        "REF-07"
+      ],
+      "edit_from": null,
+      "prompt_zh": "厨房里，她站在母亲身边，手轻轻覆在母亲握刀的手上，灶火照亮两人的侧脸，母亲低着头，她看着母亲，外套上那颗琥珀色扣子清楚可见。院线级手绘动画电影画面，21:9超宽银幕，变形宽银幕镜头质感，手绘人物线条细腻，背景是厚重的油画笔触，细微胶片颗粒，单一主光源，强烈明暗对比，大面积留白与暗部，紫红暮色、深靛夜色与暖金灯火，色彩浓郁而克制，史诗、孤独、温柔，不恐怖，原创角色设计，画面中没有任何文字和水印。"
+    }
+  ],
+  "clips": [
+    {
+      "id": "L01",
+      "scene": "第一场　古书里的荒原　黄昏",
+      "timeline": [
+        0,
+        8
+      ],
+      "duration": 8,
+      "use_seconds": [
+        0,
+        8
+      ],
+      "first_frame": "F01A",
+      "last_frame": null,
+      "action": "落日。一望无际的荒原。一只指甲盖大的小虫，驮着一摞高高的东西，从银幕左边慢慢往右爬。",
+      "voiceover": "古书里说，有一种小虫，叫蝜蝂。路上遇见什么，它都往背上放。",
+      "hook": "一只虫子占满史诗般的天地",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. A vast golden wasteland under an enormous blood-red setting sun, horizon very low. A tiny beetle in silhouette carries a tall wobbling stack on its back and crawls slowly from left to right, its long shadow crossing the whole frame. The camera remains static; heat haze trembles. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Wide dry wind, grains of sand moving, six tiny feet scratching the ground.\n\nnon_diegetic_music: N/A",
+      "accept": "虫很小，天地极大；一眼看出它在负重",
+      "retry_hint": "虫看不见：放大到画面高度的十分之一"
+    },
+    {
+      "id": "L02",
+      "scene": null,
+      "timeline": [
+        8,
+        15
+      ],
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "first_frame": "F02A",
+      "last_frame": null,
+      "action": "特写。它捡起一片叶子，放到背上。又捡起一粒石子。身子晃了晃，站稳，继续走。背上有一粒琥珀色的纽扣。",
+      "voiceover": "背得再重，也不肯停。",
+      "hook": "那粒琥珀色纽扣，后面会认出来",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. Macro shot at ground level. The beetle lifts a dry leaf onto its stack, sways under the weight, steadies itself, walks two steps, then picks up a pebble and adds it too. An amber button gleams in the stack. The camera trucks slowly beside it. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Tiny scrape of a pebble, a creak of the stack, small feet struggling.\n\nnon_diegetic_music: N/A",
+      "accept": "动作认真，有点好笑；纽扣看得见",
+      "retry_hint": "纽扣不清：首帧里放大一倍"
+    },
+    {
+      "id": "L03",
+      "scene": null,
+      "timeline": [
+        15,
+        23
+      ],
+      "duration": 8,
+      "use_seconds": [
+        0,
+        8
+      ],
+      "first_frame": "F03A",
+      "last_frame": null,
+      "action": "一只巨大的手从天上伸下来，把它背上的东西一样一样拿走。它愣了愣，往前走了几步，停下，又转回来，把东西重新背上。",
+      "voiceover": "有人可怜它，替它拿下来。它刚能走，又背上了。",
+      "hook": "被人放下的，它又自己背了回去",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. A giant gentle human hand descends from above and lifts the objects off the beetle one by one. Freed, the beetle hesitates, takes a few light steps forward, stops, then turns around, comes back and patiently loads everything onto its back again. The hand withdraws. The camera remains static. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Air moved by a huge hand, objects set down softly, light quick steps, a pause, then slow heavy steps again.\n\nnon_diegetic_music: N/A",
+      "accept": "它停下又回头那一下要清楚",
+      "retry_hint": "动作太多：手拿走东西后剪一刀"
+    },
+    {
+      "id": "L04",
+      "scene": null,
+      "timeline": [
+        23,
+        32
+      ],
+      "duration": 9,
+      "use_seconds": [
+        0,
+        9
+      ],
+      "first_frame": "F04A",
+      "last_frame": null,
+      "action": "天快黑了。小虫倒在荒原中央，背上的东西一样也没掉。风吹过去。",
+      "voiceover": "最后它累倒了，书上笑它贪心。可没有人问过，那些东西，是替谁背的。",
+      "hook": "它倒下了，东西一样没掉",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. Extreme wide shot. The beetle has fallen still in the middle of the immense wasteland, its stack leaning but not a single thing dropped. The last line of sun sinks and the sky turns from gold to violet-crimson. Wind passes, one leaf on the stack trembles. The camera pulls out with large amplitude at very slow speed. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Wind growing wider and lower, one leaf trembling, then stillness.\n\nnon_diegetic_music: N/A",
+      "accept": "安静，不惨；天色有变化",
+      "retry_hint": "太悲：保留叶子颤动，不拍腿"
+    },
+    {
+      "id": "L05",
+      "scene": "第二场　她的一天又一天　暮至夜",
+      "timeline": [
+        32,
+        40
+      ],
+      "duration": 8,
+      "use_seconds": [
+        0,
+        8
+      ],
+      "first_frame": "F05A",
+      "last_frame": null,
+      "action": "大桥，紫红色的天。同一个方向，同样小的一个人影，从银幕左边往右走。朱红色外套，长发被江风吹起来。她身后的雾里，桥面轻轻震了一下。（片名）",
+      "voiceover": "",
+      "hook": "和小虫一样的方向，一样小的人（片名出现）",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. An immense violet-crimson dusk. A long iron bridge spans the whole frame above a wide river of broken gold light. A small woman in a vermilion coat walks fast from left to right, long black hair blown back, leaning slightly forward. Far behind her the bridge vanishes into mist, and something heavy makes the railing tremble once. She does not notice. Large clean sky above. The camera trucks slowly alongside. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: River wind, quick footsteps on iron and concrete, one very low distant thud that makes the railing hum.\n\nnon_diegetic_music: N/A",
+      "accept": "和 L01 构图呼应；她背后只有雾，不露出巨兽",
+      "retry_hint": "太早露出怪物：雾再浓一些"
+    },
+    {
+      "id": "L06",
+      "scene": null,
+      "timeline": [
+        40,
+        47
+      ],
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "first_frame": "F06A",
+      "last_frame": null,
+      "action": "深夜办公室，灯一片片灭了，只剩她头顶一格。同事拎着包从门口经过，问她。她抬头就笑。同事走后，桌上那杯水，荡开一圈波纹。",
+      "voiceover": "同事：还不走？累不累？她：不累。",
+      "hook": "她每说一次\"不累\"，身后就\"咚\"地一声",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. Late night in a vast empty office, rows of blue-white ceiling lights going out one by one until only the one above her remains. She looks up from her screen toward a colleague leaving in the background and smiles at once, automatically. The colleague goes. Her smile stays a moment too long, then fades. In the glass of water on her desk one ring of ripples spreads. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Fluorescent hum, lights switching off one after another, an elevator far away, then one deep muffled thud and water trembling in a glass.\n\nnon_diegetic_music: N/A",
+      "accept": "笑来得太快、停得太久；水面波纹看得见",
+      "retry_hint": "波纹不清：补一个 1 秒特写"
+    },
+    {
+      "id": "L07",
+      "scene": null,
+      "timeline": [
+        47,
+        53
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F07A",
+      "last_frame": null,
+      "action": "末班地铁。车窗玻璃映着她的脸。没有人看她，她也就不笑了。窗外一栋栋高楼的灯，从她脸上滑过去。",
+      "voiceover": "",
+      "hook": "没人看的时候，她的脸是这样的",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. Last subway train at night. Her face is reflected in the dark door window, city towers and lit windows sliding across it. No one is watching, and her face is completely without a smile, simply blank and tired. Her eyes slowly close, then jerk open. She straightens up. The camera remains static on the reflection. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Subway rumble, rails clicking in rhythm, a tired breath.\n\nnon_diegetic_music: N/A",
+      "accept": "和 L06 的笑形成反差；打瞌睡又惊醒",
+      "retry_hint": "反射混乱：只拍侧脸"
+    },
+    {
+      "id": "L08",
+      "scene": null,
+      "timeline": [
+        53,
+        61
+      ],
+      "duration": 8,
+      "use_seconds": [
+        0,
+        8
+      ],
+      "first_frame": "F08A",
+      "last_frame": null,
+      "action": "小房间，一盏夜灯。她给孩子掖被子。孩子伸手摸她眼睛下面。她笑了。孩子睡着以后，窗外忽然暗了一下，像有什么很大的东西，慢慢走过去。",
+      "voiceover": "孩子：妈妈，你累不累？她：不累。",
+      "hook": "窗外的灯忽然被一个巨大的东西挡住",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. A small dark bedroom with one night light. She tucks in her five-year-old daughter, long hair falling forward. The child reaches up and touches the shadow under her mother's eye with one finger. The mother smiles and holds the small hand until the child's eyes close. Behind them, the window slowly darkens as something enormous and furry passes outside, blocking the city lights, then the lights return. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: A child's sleepy breath, blanket rustling, then the glass humming faintly as something huge walks past outside, one deep thud.\n\nnon_diegetic_music: N/A",
+      "accept": "孩子的手指碰到她眼下；窗外变暗要慢",
+      "retry_hint": "窗外看不出：让整扇窗完全黑一秒"
+    },
+    {
+      "id": "L09",
+      "scene": null,
+      "timeline": [
+        61,
+        70
+      ],
+      "duration": 9,
+      "use_seconds": [
+        0,
+        9
+      ],
+      "first_frame": "F09A",
+      "last_frame": null,
+      "action": "饭桌旁，一盏灯。母亲低头缝着一件小衣服，没有抬头。两个人隔着一张桌子，一问一答，都很快。针又穿了过去。",
+      "voiceover": "母亲：累不累？她：不累。你呢？母亲：我也不累。",
+      "hook": "两声\"不累\"，两声\"咚\"",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. An old kitchen lit by one warm hanging lamp, most of the wide frame in darkness. The mother sits sewing a child's shirt, head lowered. The daughter stands across the table taking off her bag. They speak without looking at each other for more than a glance. The daughter leaves the light and walks into the dark. The mother's needle pauses for half a second, then goes on. The camera remains static. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: A wall clock, thread pulled through cloth, a chair leg, two deep soft thuds: one near, one farther away.\n\nnon_diegetic_music: N/A",
+      "accept": "两人之间的距离感；针停了半秒",
+      "retry_hint": "针停不明显：后期定格 12 帧"
+    },
+    {
+      "id": "L10",
+      "scene": null,
+      "timeline": [
+        70,
+        77
+      ],
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "first_frame": "F10A",
+      "last_frame": null,
+      "action": "大桥，天亮，天黑，又天亮。她在同一个位置，越走越快。身后的雾里，那团黑影一次比一次高。",
+      "voiceover": "她每说一次，身后就重一点。她没有听见。",
+      "hook": "天色飞快轮转，身后的黑影越来越高",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. The bridge. She walks fast in the center of frame while time races around her: dawn, noon, violet dusk, night, dawn again, light sweeping over her face, crowds streaming past as blurs. In the mist behind her a dark mountain-like shape rises a little higher with every nightfall. She never looks back. The camera tracks backward in front of her at steady speed. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Accelerated city rhythm, footsteps faster and faster, beneath them slow heavy steps growing deeper each time.\n\nnon_diegetic_music: N/A",
+      "accept": "她的步子不变，天在变；黑影逐渐升高",
+      "retry_hint": "时间变化做不出：分别出黎明、黄昏、夜三张后期叠化"
+    },
+    {
+      "id": "L11",
+      "scene": "第三场　桥上　深夜",
+      "timeline": [
+        77,
+        84
+      ],
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "first_frame": "F11A",
+      "last_frame": null,
+      "action": "深夜，桥上只剩她一个人。风停了。忽然，她的长发从背后被一口热气吹起，全部飞到了前面。有谁，在她身后打了个大哈欠。她停下来。",
+      "voiceover": "",
+      "hook": "一个巨大的哈欠，把她的长发吹到了身前",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. Deep night, the bridge completely empty, sparse street lamps. She walks alone. The wind stops and her hair settles. Suddenly an enormous warm breath from behind blows all of her long hair forward over her shoulders, papers and dust rushing past her. She stops dead. The camera pushes in with small amplitude at slow speed. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Footsteps alone, wind dropping to nothing, then one gigantic, slow, sleepy yawn from behind, warm and rumbling, ending in a small smack of lips.\n\nnon_diegetic_music: N/A",
+      "accept": "头发方向反转看得清；有点好笑",
+      "retry_hint": "头发不动：强调 her hair is blown forward past her face"
+    },
+    {
+      "id": "L12",
+      "scene": null,
+      "timeline": [
+        84,
+        89
+      ],
+      "duration": 5,
+      "use_seconds": [
+        0,
+        5
+      ],
+      "first_frame": "F12A",
+      "last_frame": null,
+      "action": "她慢慢回头。两团琥珀色的光，映进她的眼睛里。",
+      "voiceover": "",
+      "hook": "先看她的眼睛，再看怪物",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. Close-up. She slowly turns around. Two huge soft amber glows light her face and are reflected in her large eyes. Her lips part. She is not afraid, only stunned. Her gaze travels upward, and upward. The camera remains static. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Her breath stopping, and in front of her a very slow, very large breathing.\n\nnon_diegetic_music: N/A",
+      "accept": "眼神从平视一路抬高",
+      "retry_hint": "表情太惊恐：加 wonder, not fear"
+    },
+    {
+      "id": "L13",
+      "scene": null,
+      "timeline": [
+        89,
+        99
+      ],
+      "duration": 10,
+      "use_seconds": [
+        0,
+        10
+      ],
+      "first_frame": "F13A",
+      "last_frame": "F13B",
+      "action": "镜头从它的脸开始，慢慢往上升。一张长进毛里的旧课桌，台灯还亮着。一格格办公楼的窗，嵌在肋骨之间。一整栋楼，只有一扇窗亮着。楼顶上，灶台冒着热气，摆着两把藤椅。最高的地方，是一张小床。",
+      "voiceover": "",
+      "hook": "全片第一个奇观：一生像地层一样压在它背上",
+      "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 10.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. The camera rises in one long majestic crane move from the beast's weary face up the mountain on its back, layer by layer: an old school desk grown into its fur with a tiny lamp still lit; ribs filled with rows of blue-white office windows; an entire old apartment block with a single warm window; on its roof a steaming stove and two worn rattan chairs; and at the very top, almost touching the clouds, a little bed with a small shape asleep under a quilt. Everything sways gently with its breathing. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: A colossal slow breath; as the camera climbs: pencil scratching, office phones and humming lights, water pipes in a building, a pot simmering, and at the top only a child's quiet breathing.\n\nnon_diegetic_music: N/A",
+      "accept": "五层都认得出；最高处的小床要安静",
+      "retry_hint": "层次混乱：拆成两条，在居民楼处剪接"
+    },
+    {
+      "id": "L14",
+      "scene": null,
+      "timeline": [
+        99,
+        108
+      ],
+      "duration": 9,
+      "use_seconds": [
+        0,
+        9
+      ],
+      "first_frame": "F14A",
+      "last_frame": null,
+      "action": "它小心地低下头，怕晃到背上的床。她和它的眼睛一样高。",
+      "voiceover": "她：你背的，是什么？巨兽：你不累的那些。巨兽：你说一次，我背一样。",
+      "hook": "她只有它一只眼睛那么高",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. Side view. The beast lowers its enormous head very carefully, so as not to shake the little bed far above, until its eye is level with her whole body. She and the eye look at each other in silence across a small patch of lamplight. It blinks slowly, unable to close its eyes completely. Its ear flicks, embarrassed. The camera remains static. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Fur sliding over concrete, deep slow breathing, river far below.\n\nnon_diegetic_music: N/A",
+      "accept": "比例；它低头时很小心",
+      "retry_hint": "没有互动感：让她的头发随它的呼吸轻轻摆动"
+    },
+    {
+      "id": "L15",
+      "scene": null,
+      "timeline": [
+        108,
+        116
+      ],
+      "duration": 8,
+      "use_seconds": [
+        0,
+        8
+      ],
+      "first_frame": "F15A",
+      "last_frame": null,
+      "action": "她走近，拨开长毛，摸到那张课桌。桌边刻着一个歪歪扭扭的小太阳，是她小时候刻的。她的手停在那里。",
+      "voiceover": "她：……放下来吧。",
+      "hook": "桌上那个小太阳，记住它",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. She steps close, parts the long fur and finds the old school desk. Her fingers trace a crooked little sun carved into its side. The tiny lamp lights her face. Her habitual smile starts to appear, falters, and does not come. She rests her forehead against the fur. The camera pushes in with small amplitude at very slow speed. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Fingertips on old wood, the small hum of a desk lamp, one unsteady breath.\n\nnon_diegetic_music: N/A",
+      "accept": "小太阳清楚可见；笑没有笑出来",
+      "retry_hint": "刻痕不清：单独出 2 秒特写"
+    },
+    {
+      "id": "L16",
+      "scene": null,
+      "timeline": [
+        116,
+        126
+      ],
+      "duration": 10,
+      "use_seconds": [
+        0,
+        10
+      ],
+      "first_frame": "F16A",
+      "last_frame": "F16B",
+      "action": "办公楼的灯，一格一格灭了。试卷、报表、账单，一张张飞起来，像一大群白鸟，铺满了整个夜空，往江面上飞去。那栋楼被它轻轻放在江边，融进了城市的灯火里。",
+      "voiceover": "",
+      "hook": "全片最大的场面：压着她的纸，变成满天白鸟",
+      "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 10.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. The blue-white windows in its ribs go dark one by one. Then exam papers, reports and bills lift off its back, a few at first, then tens of thousands, wheeling into the sky like an enormous flock of white birds, sweeping across the whole width of the frame and out over the river. The beast gently sets the apartment block down on the far bank, where it becomes just one more light in the city. With every burden gone it stands a little taller. The camera pulls out with large amplitude at slow speed. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Switches clicking off one by one, then a rush of paper wings swelling to a vast roar over water, slowly passing into the distance.\n\nnon_diegetic_music: N/A",
+      "accept": "纸鸟铺满银幕；蓝白光全部熄灭",
+      "retry_hint": "纸不像鸟：加 folding and beating like wings"
+    },
+    {
+      "id": "L17",
+      "scene": null,
+      "timeline": [
+        126,
+        135
+      ],
+      "duration": 9,
+      "use_seconds": [
+        0,
+        9
+      ],
+      "first_frame": "F17A",
+      "last_frame": null,
+      "action": "只剩那张小床。她伸手，它往后缩了缩，不肯放。她没有收回手。它看了她很久，慢慢把背压低。她把睡着的孩子，连被子一起抱进怀里。",
+      "voiceover": "她：这个，我来抱。",
+      "hook": "有些东西，它舍不得放",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. Only the stove, the two chairs and the little bed remain. She reaches for the bed; the beast shifts away protectively and will not give it up. She keeps her arms held out. It looks at her for a long moment, then lowers its back until the bed is level with her. She lifts the sleeping child, quilt and all, into her arms and holds her close. The camera remains static. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Fur shifting, a protective low hum, a quilt being gathered, a child sighing in sleep.\n\nnon_diegetic_music: N/A",
+      "accept": "它先躲，后低头；她抱得很稳",
+      "retry_hint": "动作复杂：在它低下背时剪一刀"
+    },
+    {
+      "id": "L18",
+      "scene": null,
+      "timeline": [
+        135,
+        144
+      ],
+      "duration": 9,
+      "use_seconds": [
+        0,
+        9
+      ],
+      "first_frame": "F18A",
+      "last_frame": null,
+      "action": "高空往下看。长长的桥上，它侧躺着，眼睛终于闭上了。她抱着孩子靠着它坐下，长发安安静静落在肩上。它的影子盖住她们，像一片树荫。天快亮了。",
+      "voiceover": "那天，她晚到了一会儿。天，也没有塌。",
+      "hook": "闭不上的眼睛，闭上了",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. High overhead view of the long bridge crossing the whole frame. The beast lies on its side, its eyes closing completely for the first time. She sits leaning against it with the child in her arms, asleep, her long hair resting still. Its great shadow covers them like the shade of a tree. The river slowly turns violet and gold with first light. The camera descends extremely slowly. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Deep contented breathing, river water, the first bird. Nothing else.\n\nnon_diegetic_music: N/A",
+      "accept": "俯拍构图干净；影子像树荫",
+      "retry_hint": "构图乱：首帧定死，视频只动水光和呼吸"
+    },
+    {
+      "id": "L19",
+      "scene": "第四场　家　夜",
+      "timeline": [
+        144,
+        154
+      ],
+      "duration": 10,
+      "use_seconds": [
+        0,
+        10
+      ],
+      "first_frame": "F19A",
+      "last_frame": null,
+      "action": "又一个晚上。母亲还在那盏灯下。还是那一句。她习惯性地笑了一下，嘴张开，那句话却没有出来。笑慢慢没有了。",
+      "voiceover": "母亲：累不累？她：……累。",
+      "hook": "那个习惯性的笑，第一次没有了",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. Night, the same lamp, the same table. She stands in the doorway, long hair on her shoulders. The mother in the blurred foreground sews without looking up. The daughter's automatic smile appears, her lips form the start of a word, and stop. [Shot 2] At 00:04.500, the camera cuts to a close-up of her face: the smile slowly leaves it, her large eyes grow wet but no tear falls, and she lets out a breath as if setting something down. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: The wall clock, needle and thread. The thread stops. A long breath.\n\nnon_diegetic_music: N/A",
+      "accept": "笑消失的过程要慢；不掉泪",
+      "retry_hint": "两镜脸不一致：都用 REF-01，第二镜单独出首帧拆开生成"
+    },
+    {
+      "id": "L20",
+      "scene": null,
+      "timeline": [
+        154,
+        163
+      ],
+      "duration": 9,
+      "use_seconds": [
+        0,
+        9
+      ],
+      "first_frame": "F20A",
+      "last_frame": null,
+      "action": "针停住了。过了很久。母亲没有看她，把针别在衣服上，扶着桌子，站了起来。",
+      "voiceover": "母亲：我去给你做吃的。",
+      "hook": "停住的针，全片最长的一次沉默",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. Close-up of the mother's rough hands. The needle has stopped in mid-air, the thread taut. Nothing moves for three seconds. Then she pins the needle into the cloth, lays it down, puts one palm on the table and stands up out of frame. Where a button is missing on her dark red cardigan, a loose thread hangs. The camera remains static. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Silence for three seconds except the clock. A needle pushed into cloth, a chair moving back.\n\nnon_diegetic_music: N/A",
+      "accept": "前 3 秒完全不动；毛衣上缺一颗扣子",
+      "retry_hint": "手指畸形：优先保证首帧，视频少动"
+    },
+    {
+      "id": "L21",
+      "scene": null,
+      "timeline": [
+        163,
+        170
+      ],
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "first_frame": "F21A",
+      "last_frame": null,
+      "action": "母亲往厨房走，手在腰上按了一下。灶火点着了。切菜声响起来。她坐在桌边，看着那个背影。",
+      "voiceover": "",
+      "hook": "她按了一下腰，以为没有人看见",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. Seen from the dining table. The mother walks into the small kitchen and, thinking no one sees, presses one hand against her lower back for a moment. She strikes the stove alight and warm fire becomes the only light. She begins to chop vegetables. In the dark foreground the daughter sits watching her back. The camera remains static. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Slippers, the stove catching with a soft whoomp, a knife on a wooden board, steady and quick.\n\nnon_diegetic_music: N/A",
+      "accept": "按腰的动作自然、短",
+      "retry_hint": "太刻意：缩短到半秒"
+    },
+    {
+      "id": "L22",
+      "scene": null,
+      "timeline": [
+        170,
+        180
+      ],
+      "duration": 10,
+      "use_seconds": [
+        0,
+        10
+      ],
+      "first_frame": "F22A",
+      "last_frame": "F22B",
+      "action": "灶火把母亲的影子投在墙上。火旺了一下，影子变了。母亲身后，也跟着一个。背上的东西一层一层，顶到了房梁。最高的地方，是一张小课桌。桌边，一个歪歪扭扭的小太阳。",
+      "voiceover": "",
+      "hook": "她小时候的那张课桌，在母亲背上的最高处",
+      "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 10.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. Firelight throws the mother's shadow on the old white wall. The flame rises, and behind her shadow another appears: a great weary beast standing at her back, its burden climbing layer by layer up the wall as the camera tilts up with it: pots, medicine jars, an umbrella, a pair of small shoes, a bicycle, all the way to the ceiling beam. At the very top sits a small school desk, and through the carving on its side firelight shines in the shape of a crooked little sun. The mother keeps cooking. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Chopping, fire breathing louder, and beneath it a slow heavy breath that is not hers.\n\nnon_diegetic_music: N/A",
+      "accept": "墙影逐层升高；最后停在小太阳上",
+      "retry_hint": "影子认不出：小太阳用后期叠加"
+    },
+    {
+      "id": "L23",
+      "scene": null,
+      "timeline": [
+        180,
+        186
+      ],
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "first_frame": "F23A",
+      "last_frame": null,
+      "action": "她站起来，走进厨房，把手放在母亲握刀的手上。这一次，她看着母亲的眼睛问。切菜声停了。母亲没有回头。黑屏。",
+      "voiceover": "她：妈，你累不累？",
+      "hook": "同一句话，这一次是真的在问",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Theatrical hand-drawn animated feature film, ultra-wide cinematic composition, delicate hand-drawn character linework over thick oil-painted backgrounds, fine film grain, one motivated light source, strong contrast of light and dark, generous negative space, violet-crimson dusk, deep indigo night and warm golden lamplight. The daughter stands beside her mother in the firelight and lays her hand gently over the hand holding the knife. The amber button on her coat glows; it matches the ones on the mother's cardigan. She looks directly at her mother's face. The chopping stops. The mother does not turn her head; only her hand, slowly, stops holding the knife so tightly. The camera pushes in with small amplitude at very slow speed. Restrained, truthful acting with small gestures. Epic, lonely and tender, never horror. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: The knife stops. Only the fire, and water about to boil.\n\nnon_diegetic_music: N/A",
+      "accept": "手覆手；停在回答之前",
+      "retry_hint": "表情过满：只拍两只手"
+    }
+  ],
+  "overlays": [
+    {
+      "time": [
+        34.0,
+        38.4
+      ],
+      "asset": "assets/系列名-身上有怪.png",
+      "position": "画面上方天空，居中"
+    },
+    {
+      "time": [
+        34.6,
+        38.4
+      ],
+      "asset": "assets/片名-不累.png",
+      "position": "系列名下方，居中，0.8 秒淡入"
+    }
+  ],
+  "black_screen": [
+    186,
+    198
+  ],
+  "voice": {
+    "style": {
+      "旁白": "和第 1 集同一个声音：中年男声，低、近、慢，不煽情",
+      "她": "三十岁出头女声，清亮温柔，说\"不累\"时总是太快、带笑；说\"累\"和最后一句时，才是真实的声音",
+      "母亲": "六十多岁女声，带一点乡音，永远像在随口说话",
+      "巨兽": "极低、极慢、胸腔共鸣，但很温和，有点害羞。不要怪物腔，不要特效过重",
+      "孩子": "五岁左右，很困",
+      "同事": "随口一问"
+    },
+    "lines": [
+      {
+        "clip": "L01",
+        "speaker": "旁白",
+        "text": "古书里说，有一种小虫，叫蝜蝂。",
+        "start": 0.8,
+        "end": 3.8,
+        "direction": "平静开讲，像在灯下翻开一本旧书"
+      },
+      {
+        "clip": "L01",
+        "speaker": "旁白",
+        "text": "路上遇见什么，它都往背上放。",
+        "start": 4.4,
+        "end": 7.4,
+        "direction": "稍带一点好奇"
+      },
+      {
+        "clip": "L02",
+        "speaker": "旁白",
+        "text": "背得再重，也不肯停。",
+        "start": 2.6,
+        "end": 5.2,
+        "direction": "放慢"
+      },
+      {
+        "clip": "L03",
+        "speaker": "旁白",
+        "text": "有人可怜它，替它拿下来。",
+        "start": 0.8,
+        "end": 3.4,
+        "direction": "温和"
+      },
+      {
+        "clip": "L03",
+        "speaker": "旁白",
+        "text": "它刚能走，又背上了。",
+        "start": 4.6,
+        "end": 7,
+        "direction": "带一点叹息"
+      },
+      {
+        "clip": "L04",
+        "speaker": "旁白",
+        "text": "最后它累倒了，书上笑它贪心。",
+        "start": 0.8,
+        "end": 4,
+        "direction": "平静"
+      },
+      {
+        "clip": "L04",
+        "speaker": "旁白",
+        "text": "可没有人问过，那些东西，是替谁背的。",
+        "start": 4.8,
+        "end": 8.4,
+        "direction": "全片的问题，轻轻放下"
+      },
+      {
+        "clip": "L06",
+        "speaker": "同事",
+        "text": "还不走？累不累？",
+        "start": 0.8,
+        "end": 2.4,
+        "direction": "随口一问"
+      },
+      {
+        "clip": "L06",
+        "speaker": "她",
+        "text": "不累。",
+        "start": 2.8,
+        "end": 3.6,
+        "direction": "笑着，太快了"
+      },
+      {
+        "clip": "L08",
+        "speaker": "孩子",
+        "text": "妈妈，你累不累？",
+        "start": 1,
+        "end": 2.8,
+        "direction": "很困，认真"
+      },
+      {
+        "clip": "L08",
+        "speaker": "她",
+        "text": "不累。",
+        "start": 3.4,
+        "end": 4.4,
+        "direction": "很轻，哄她"
+      },
+      {
+        "clip": "L09",
+        "speaker": "母亲",
+        "text": "累不累？",
+        "start": 0.8,
+        "end": 1.8,
+        "direction": "没抬头，每天都问"
+      },
+      {
+        "clip": "L09",
+        "speaker": "她",
+        "text": "不累。你呢？",
+        "start": 2.4,
+        "end": 4,
+        "direction": "顺口，没有真的在问"
+      },
+      {
+        "clip": "L09",
+        "speaker": "母亲",
+        "text": "我也不累。",
+        "start": 4.8,
+        "end": 6,
+        "direction": "一样顺口"
+      },
+      {
+        "clip": "L10",
+        "speaker": "旁白",
+        "text": "她每说一次，身后就重一点。",
+        "start": 1,
+        "end": 3.8,
+        "direction": "平静"
+      },
+      {
+        "clip": "L10",
+        "speaker": "旁白",
+        "text": "她没有听见。",
+        "start": 4.8,
+        "end": 6.2,
+        "direction": "更轻"
+      },
+      {
+        "clip": "L14",
+        "speaker": "她",
+        "text": "你背的，是什么？",
+        "start": 1,
+        "end": 2.6,
+        "direction": "声音很小"
+      },
+      {
+        "clip": "L14",
+        "speaker": "巨兽",
+        "text": "你不累的那些。",
+        "start": 3.6,
+        "end": 5.2,
+        "direction": "极低、极慢、温和，有点不好意思"
+      },
+      {
+        "clip": "L14",
+        "speaker": "巨兽",
+        "text": "你说一次，我背一样。",
+        "start": 6,
+        "end": 8,
+        "direction": "老实巴交，没有责怪"
+      },
+      {
+        "clip": "L15",
+        "speaker": "她",
+        "text": "……放下来吧。",
+        "start": 5.4,
+        "end": 7.2,
+        "direction": "像对它说，也像对自己说"
+      },
+      {
+        "clip": "L17",
+        "speaker": "她",
+        "text": "这个，我来抱。",
+        "start": 4,
+        "end": 5.8,
+        "direction": "第一次说得很稳"
+      },
+      {
+        "clip": "L18",
+        "speaker": "旁白",
+        "text": "那天，她晚到了一会儿。",
+        "start": 2,
+        "end": 4.4,
+        "direction": "轻松"
+      },
+      {
+        "clip": "L18",
+        "speaker": "旁白",
+        "text": "天，也没有塌。",
+        "start": 5.6,
+        "end": 7.4,
+        "direction": "带一点笑意"
+      },
+      {
+        "clip": "L19",
+        "speaker": "母亲",
+        "text": "累不累？",
+        "start": 1,
+        "end": 2,
+        "direction": "和前面一模一样的语气"
+      },
+      {
+        "clip": "L19",
+        "speaker": "她",
+        "text": "……累。",
+        "start": 7.6,
+        "end": 8.8,
+        "direction": "很轻，像终于放下"
+      },
+      {
+        "clip": "L20",
+        "speaker": "母亲",
+        "text": "我去给你做吃的。",
+        "start": 4.4,
+        "end": 6.4,
+        "direction": "平常得不能再平常"
+      },
+      {
+        "clip": "L23",
+        "speaker": "她",
+        "text": "妈，你累不累？",
+        "start": 2.2,
+        "end": 4,
+        "direction": "很慢，看着她问"
+      },
+      {
+        "clip": "黑屏",
+        "speaker": "旁白",
+        "text": "那只小虫，从来没有人问过它一句：累不累。",
+        "abs": [
+          187.2,
+          191
+        ],
+        "direction": "黑屏一秒后再开口，很轻"
+      },
+      {
+        "clip": "黑屏",
+        "speaker": "旁白",
+        "text": "有人问你的时候，别说不累。",
+        "abs": [
+          191.8,
+          194.4
+        ],
+        "direction": "像对一个熟人说"
+      },
+      {
+        "clip": "黑屏",
+        "speaker": "旁白",
+        "text": "也记得，问问她。",
+        "abs": [
+          195,
+          196.8
+        ],
+        "direction": "最轻的一句，说完只剩灶火声"
+      }
+    ]
+  },
+  "music": "纯器乐，无人声。大提琴独奏为主，配低音弦乐、古琴单音、远处的铜管。0到32秒：古琴单音与辽阔的低音弦乐；32到40秒：大提琴奏出主旋律第一句，片名处停；40到70秒：很少的钢琴单音，每声\"咚\"之后留白；70到77秒：弦乐节奏加快，层层收紧；77到89秒：完全没有音乐；89到99秒：低音弦乐与铜管缓慢升起，庄严；99到116秒：只剩大提琴长音；116到126秒：全乐队展开主旋律，全片唯一一次放开，辽阔、明亮；126到144秒：收回为大提琴与竖琴；144到186秒：没有音乐，只有时钟、针线、切菜和灶火；170到180秒可以有一个极低的持续音；黑屏后仍无音乐，最后一句旁白说完，大提琴只拉主旋律的第一个音"
+}
