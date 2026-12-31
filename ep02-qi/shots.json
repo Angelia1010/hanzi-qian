@@ -143,7 +143,7 @@
       ],
       "first_frame": "K00",
       "last_frame": "K01",
-      "voiceover": "你说过的“放弃”，藏着两只手，正要扔掉一个孩子。",
+      "voiceover": "放弃的“弃”，最早是一幅画：有人，在扔孩子。",
       "hook": "扔掉的纸团，落着落着变成了襁褓",
       "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. A crumpled ball of white paper falls slowly through darkness, already moving on the first frame. Vermilion ink spreads through it until it is entirely red; the creases soften into folds of cloth and it becomes a small tied bundle, still falling. Two large ink-black hands rise to meet it with a bamboo basket and catch it, sinking a little with its weight. The camera descends with it the whole time. One single continuous unbroken take, no cuts, every shape flows and transforms into the next, motion eases in at the start and eases out at the end. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Paper turning in the air, its rustle softening into cloth, then a light landing on woven bamboo.\n\nnon_diegetic_music: N/A",
       "accept": "纸变布没有断点；始终在往下落",
@@ -163,7 +163,7 @@
       ],
       "first_frame": "K01",
       "last_frame": "K02",
-      "voiceover": "你看，上面是孩子，中间是簸箕，下面，就是那两只手。这个字，就是弃。",
+      "voiceover": "你看，最上面是孩子，中间是簸箕，底下是两只手。连起来，就是扔掉。",
       "hook": "双手、簸箕、襁褓的轮廓，直接化成那个古字",
       "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 7.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. The symmetrical figure of bundle, basket and two hands holds still for a breath, then its outlines loosen into wet ink. The ink drifts gently outward toward the edges of the paper, clearing the center within three seconds until it is a completely empty sheet. The edges keep breathing slowly. At the six-second mark a soft shock wave passes through the paper. One single continuous unbroken take, no cuts, every shape flows and transforms into the next, motion eases in at the start and eases out at the end. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Bamboo creak dissolving into wet ink moving on paper, near silence, then one deep drum-like thud at six seconds.\n\nnon_diegetic_music: N/A",
       "accept": "轮廓化开时古字正好接上；中央最后完全空白",
@@ -183,7 +183,7 @@
       ],
       "first_frame": "K02",
       "last_frame": "K03",
-      "voiceover": "传说，真有这么个孩子，名字就叫弃。刚出生，就被放进了窄巷里。",
+      "voiceover": "传说里，真有个孩子，名字就叫弃。因为他一出生，就被扔了。",
       "hook": "墨流成了高墙，一滴红落地成了襁褓",
       "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 6.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. From the top edge of the empty paper, two broad streams of black ink run downward on the left and right and harden into towering walls, forming a deep narrow alley. Between them one drop of vermilion falls from above, slowly, and as it touches the ground it swells softly into the small tied bundle. Light settles on it. The camera tilts down following the falling drop. One single continuous unbroken take, no cuts, every shape flows and transforms into the next, motion eases in at the start and eases out at the end. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Ink running down paper, thickening into stone; one drop falling; cloth settling on the ground; far away, a low rumble begins.\n\nnon_diegetic_music: N/A",
       "accept": "从白纸到巷子没有切换感",
@@ -203,7 +203,7 @@
       ],
       "first_frame": "K03",
       "last_frame": "K04",
-      "voiceover": "牛马迎面狂奔，却都绕开了他。于是，他又被放到了冰上。",
+      "voiceover": "先扔在巷子里，牛马冲过来，却都绕着他走。那就再扔，扔到冰上。",
       "hook": "扬起的尘土，落下来变成了雪",
       "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 7.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. The rumble arrives: a great herd of ink-black oxen and horses pours down the alley toward the bundle and parts around it like a river around a stone, hooves never touching it. The dust they raise fills the whole frame, pale and thick. The walls melt away inside the dust. The dust slows, whitens and becomes gently falling snow, and as it clears the same bundle lies in the same place, now in the middle of a vast frozen river. The bundle stays at the center of the frame throughout. One single continuous unbroken take, no cuts, every shape flows and transforms into the next, motion eases in at the start and eases out at the end. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Hooves swelling to thunder, parting on both sides and fading; dust hissing, softening into the silence of falling snow.\n\nnon_diegetic_music: N/A",
       "accept": "襁褓始终在同一位置；尘变雪是全片最顺的一处转场",
@@ -223,7 +223,7 @@
       ],
       "first_frame": "K04",
       "last_frame": "K05",
-      "voiceover": "可是天上的鸟，一只接一只落下来，用翅膀，把他盖住了。",
+      "voiceover": "结果天上的鸟，一只接一只飞下来，张开翅膀，给他当被子。",
       "hook": "万鸟的翅膀合成一朵黑色的花",
       "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 7.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. Snow drifts over the still bundle. The distant flock wheels closer in one long spiral and begins to land, first one bird, then ten, then thousands, each spreading its wings over the others in rings, layer upon layer, until they close into one enormous black flower bud with warm vermilion light glowing between the feathers. The camera pushes in slowly and steadily. One single continuous unbroken take, no cuts, every shape flows and transforms into the next, motion eases in at the start and eases out at the end. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Wind over ice, one pair of wings, then ten, then a storm of wings folding, until everything is warm and muffled.\n\nnon_diegetic_music: N/A",
       "accept": "一只、十只、成千上万，有递进；红光透出",
@@ -243,7 +243,7 @@
       ],
       "first_frame": "K05",
       "last_frame": "K06",
-      "voiceover": "翅膀底下，是那双手，它们回来了。原来扔掉和抱起，是同一双手。",
+      "voiceover": "母亲看见了，伸出手，把他抱回了家。扔他的，是这双手。抱他的，也是。",
       "hook": "翅膀一根根变成手指：是那双手回来了",
       "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 7.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. The black flower breathes once. Its feathers slowly smooth and lengthen, and layer by layer the wings turn into fingers: what was holding the bundle is now a pair of large ink-black hands, the very hands that let it go. They tremble, then close more tightly around the vermilion bundle and draw it in. Pale morning light grows behind them. The camera keeps pushing in at the same slow speed. One single continuous unbroken take, no cuts, every shape flows and transforms into the next, motion eases in at the start and eases out at the end. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Feathers brushing, softening into skin and cloth; one unsteady breath; an embrace tightening.\n\nnon_diegetic_music: N/A",
       "accept": "羽毛变手指连贯；手的样子和 K01 是同一双",
@@ -263,7 +263,7 @@
       ],
       "first_frame": "K06",
       "last_frame": "K07",
-      "voiceover": "后来他长大了，教天下人种庄稼。被扔掉的那个，养活了所有人。",
+      "voiceover": "这孩子长大了，特别会种地，教会了天下人。没人要的孩子，让天下人吃上了饭。",
       "hook": "手掌打开，孩子成了一株苗，铺满大地",
       "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 8.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. The two hands lower the bundle to the earth and gently open. In the palms there is now a small vermilion seedling, and they press it into the soil. The hands withdraw as the camera begins to rise, never stopping: from that single point rows of vermilion grain ripple outward over plains and hills to the horizon like a red sea, and a tiny figure who has grown up is standing in its center. One single continuous unbroken take, no cuts, every shape flows and transforms into the next, motion eases in at the start and eases out at the end. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Hands opening, soil pressed down, a sprout breaking through, then an ever-widening rustle of grain rolling to the horizon like surf.\n\nnon_diegetic_music: N/A",
       "accept": "上升一气呵成；从一点向外蔓延",
@@ -283,7 +283,7 @@
       ],
       "first_frame": "K07",
       "last_frame": "K08",
-      "voiceover": "所以今天的弃，簸箕不见了，孩子还在，那两只手，也还在。",
+      "voiceover": "再看今天的“弃”，簸箕没了。只剩下孩子，和抱着他的手。",
       "hook": "大地越来越远，变成了一张纸",
       "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 6.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. The camera keeps rising. The red fields grow smaller and paler, their rows becoming the fine fibers of paper, until the whole land is a sheet of aged rice paper, clean and empty in the center with only a faint trace of vermilion grain at the edges. It settles and holds still. One single continuous unbroken take, no cuts, every shape flows and transforms into the next, motion eases in at the start and eases out at the end. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: The surf of grain thinning into the quiet grain of paper, a light wind, stillness.\n\nnon_diegetic_music: N/A",
       "accept": "大地变纸没有切换感；中央空白",
@@ -303,7 +303,7 @@
       ],
       "first_frame": "K08",
       "last_frame": "K09",
-      "voiceover": "下次你想放弃，就想想那双手。它们也能，把东西抱回来。",
+      "voiceover": "所以想放弃的时候，先别急着扔。能扔掉它的手，也能把它捡回来。",
       "hook": "原来还是开头那团纸，被人捡回来展平了",
       "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 6.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. Fine creases spread across the empty paper from its center, and the edges fall away into darkness: it is the crumpled paper from the very beginning, being smoothed open. Two ink-black hands come into view, pressing it flat, slowly, crease by crease. When they rest, one tiny vermilion sprout stands up where the creases meet. The camera remains static from above. One single continuous unbroken take, no cuts, every shape flows and transforms into the next, motion eases in at the start and eases out at the end. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Paper creasing, then slow careful smoothing, a quiet room, one tiny pop of a sprout.\n\nnon_diegetic_music: N/A",
       "accept": "认得出是开头那团纸；纸上没有字；小苗很小",
@@ -323,7 +323,7 @@
       ],
       "first_frame": "K09",
       "last_frame": "K10",
-      "voiceover": "下一个字，你说得最多。可它原来，是一件兵器。",
+      "voiceover": "下一个字，你每天都在说。可它原来，是一件兵器。",
       "hook": "纸变成镜子，照出一件带齿的兵器",
       "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. The hands slide away. Shadow gathers over the white sheet from its edges; the paper darkens, hardens and gains a dull shine until it has become an old bronze mirror in the same place. Inside it a black human silhouette is pointing at its own chest. From behind its shoulder a long ancient blade with a row of jagged teeth slowly rises, as if it had always been part of the body. One single continuous unbroken take, no cuts, every shape flows and transforms into the next, motion eases in at the start and eases out at the end. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Paper stiffening into metal, a low hum, a finger tapping cloth twice, a slow scrape of toothed metal.\n\nnon_diegetic_music: N/A",
       "accept": "看不见脸；兵器齿形清楚；结尾后期切黑",
@@ -371,17 +371,17 @@
       {
         "t": 48.8,
         "asset": "assets/弃-甲骨文-无簸箕.png",
-        "do": "说\"簸箕不见了\"，0.6 秒像灰一样散去"
+        "do": "说\"簸箕没了\"，0.6 秒像灰一样散去"
       },
       {
         "t": 50.2,
         "asset": "assets/弃-楷书-孩子红.png",
-        "do": "说\"孩子还在\"，0.5 秒溶解"
+        "do": "说\"只剩下孩子\"，0.5 秒溶解"
       },
       {
-        "t": 51.3,
+        "t": 51.6,
         "asset": "assets/弃-楷书-双手红.png",
-        "do": "说\"两只手\"，0.3 秒过渡"
+        "do": "说\"抱着他的手\"，0.3 秒过渡"
       },
       {
         "t": 52.3,
@@ -391,132 +391,132 @@
     ]
   },
   "voice": {
-    "style_zh": "中年男声，低沉、干净、近距离收音，像深夜在耳边讲一件旧案。语速中等偏慢，每分钟约240字。克制，不煽情，不要播音腔，不要刻意恐怖。",
+    "style_zh": "和第 1 集同一个男声，但更生动：像坐在你对面，讲一件刚听来的奇事。有快有慢，该惊讶时惊讶，该温柔时放轻，该停就停。一口气讲完整个故事，不要一句一顿，不要播音腔。",
     "lines": [
       {
         "clip": "Q01",
-        "text": "你说过的“放弃”，藏着两只手，正要扔掉一个孩子。",
+        "text": "放弃的“弃”，最早是一幅画：有人，在扔孩子。",
         "start": 0.4,
-        "end": 4.8,
-        "direction": "直接说，像凑近了讲一个秘密"
+        "end": 4.7,
+        "direction": "第一句就要抓人，\"在扔孩子\"前停半拍"
       },
       {
         "clip": "Q02",
-        "text": "你看，上面是孩子，中间是簸箕，下面，就是那两只手。",
-        "start": 5.9,
+        "text": "你看，最上面是孩子，中间是簸箕，底下是两只手。",
+        "start": 5.8,
         "end": 10.2,
-        "direction": "顺着看下来，不停顿"
+        "direction": "一样一样指给人看"
       },
       {
         "clip": "Q02",
-        "text": "这个字，就是弃。",
-        "start": 10.5,
+        "text": "连起来，就是扔掉。",
+        "start": 10.4,
         "end": 11.9,
-        "direction": "\"弃\"落在鼓点上"
+        "direction": "\"扔掉\"落在鼓点上，干脆"
       },
       {
         "clip": "Q03",
-        "text": "传说，真有这么个孩子，名字就叫弃。",
+        "text": "传说里，真有个孩子，名字就叫弃。",
         "start": 12.4,
-        "end": 15.2,
-        "direction": "顺势往下讲"
+        "end": 15.3,
+        "direction": "来了兴致，像要讲一件奇事"
       },
       {
         "clip": "Q03",
-        "text": "刚出生，就被放进了窄巷里。",
+        "text": "因为他一出生，就被扔了。",
         "start": 15.5,
         "end": 17.8,
-        "direction": "轻"
+        "direction": "语气一沉"
       },
       {
         "clip": "Q04",
-        "text": "牛马迎面狂奔，却都绕开了他。",
-        "start": 18.8,
-        "end": 21.6,
-        "direction": "前快后慢"
+        "text": "先扔在巷子里，牛马冲过来，却都绕着他走。",
+        "start": 18.4,
+        "end": 22.3,
+        "direction": "越说越快，\"绕着他走\"带惊讶"
       },
       {
         "clip": "Q04",
-        "text": "于是，他又被放到了冰上。",
-        "start": 22.4,
+        "text": "那就再扔，扔到冰上。",
+        "start": 22.7,
         "end": 24.6,
-        "direction": "随着雪慢下来"
+        "direction": "冷下来"
       },
       {
         "clip": "Q05",
-        "text": "可是天上的鸟，一只接一只落下来，",
-        "start": 26,
+        "text": "结果天上的鸟，一只接一只飞下来，",
+        "start": 25.9,
         "end": 28.8,
-        "direction": "一点点变暖"
+        "direction": "慢慢变暖，自己也觉得神奇"
       },
       {
         "clip": "Q05",
-        "text": "用翅膀，把他盖住了。",
+        "text": "张开翅膀，给他当被子。",
         "start": 29.2,
         "end": 31.4,
-        "direction": "放轻"
+        "direction": "带一点笑意，全片最温柔的一句"
       },
       {
         "clip": "Q06",
-        "text": "翅膀底下，是那双手，它们回来了。",
-        "start": 33,
+        "text": "母亲看见了，伸出手，把他抱回了家。",
+        "start": 32.8,
         "end": 35.8,
-        "direction": "有一点意外"
+        "direction": "松一口气"
       },
       {
         "clip": "Q06",
-        "text": "原来扔掉和抱起，是同一双手。",
-        "start": 36.3,
-        "end": 38.8,
-        "direction": "全片的中心，慢"
+        "text": "扔他的，是这双手。抱他的，也是。",
+        "start": 36.2,
+        "end": 38.9,
+        "direction": "慢，\"也是\"放轻"
       },
       {
         "clip": "Q07",
-        "text": "后来他长大了，教天下人种庄稼。",
-        "start": 40.4,
-        "end": 43.2,
-        "direction": "随着镜头升起"
+        "text": "这孩子长大了，特别会种地，教会了天下人。",
+        "start": 39.8,
+        "end": 43.4,
+        "direction": "明亮起来，替他高兴"
       },
       {
         "clip": "Q07",
-        "text": "被扔掉的那个，养活了所有人。",
+        "text": "没人要的孩子，让天下人吃上了饭。",
         "start": 43.7,
-        "end": 46.6,
-        "direction": "\"所有人\"放慢"
+        "end": 46.8,
+        "direction": "放慢，有分量"
       },
       {
         "clip": "Q08",
-        "text": "所以今天的弃，簸箕不见了，",
-        "start": 47.7,
+        "text": "再看今天的“弃”，簸箕没了。",
+        "start": 47.5,
         "end": 49.8,
-        "direction": "像发现了什么"
+        "direction": "像忽然发现了什么"
       },
       {
         "clip": "Q08",
-        "text": "孩子还在，那两只手，也还在。",
+        "text": "只剩下孩子，和抱着他的手。",
         "start": 50.1,
         "end": 52.7,
-        "direction": "一样一样数"
+        "direction": "轻，暖"
       },
       {
         "clip": "Q09",
-        "text": "下次你想放弃，就想想那双手。",
+        "text": "所以想放弃的时候，先别急着扔。",
         "start": 53.4,
-        "end": 56,
-        "direction": "对着一个人说"
+        "end": 56.1,
+        "direction": "对着一个朋友说"
       },
       {
         "clip": "Q09",
-        "text": "它们也能，把东西抱回来。",
-        "start": 56.4,
-        "end": 58.7,
-        "direction": "很轻，暖的"
+        "text": "能扔掉它的手，也能把它捡回来。",
+        "start": 56.3,
+        "end": 58.9,
+        "direction": "很稳"
       },
       {
         "clip": "Q10",
-        "text": "下一个字，你说得最多。",
+        "text": "下一个字，你每天都在说。",
         "start": 59.4,
-        "end": 61.3,
+        "end": 61.4,
         "direction": "压低，重新吊起来"
       },
       {
@@ -528,9 +528,9 @@
       },
       {
         "clip": "黑屏",
-        "text": "猜到了吗？",
-        "start": 64.6,
-        "end": 65.7,
+        "text": "你猜，是哪个字？",
+        "start": 64.5,
+        "end": 65.9,
         "direction": "黑屏里说"
       }
     ]
