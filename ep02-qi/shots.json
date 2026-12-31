@@ -1,0 +1,559 @@
+{
+  "series": "汉字奇案",
+  "episode": "02",
+  "title": "弃",
+  "total_seconds": 63,
+  "model": "MiniMax-H3",
+  "model_params": {
+    "resolution_test": "768P",
+    "resolution_final": "2K",
+    "generate_audio": true,
+    "aigc_watermark": false,
+    "aspect": "由首帧图决定，首帧必须是 9:16"
+  },
+  "references": [
+    {
+      "id": "REF-01",
+      "name": "双手与簸箕",
+      "prompt_zh": "道具设定图，一双墨黑色的大手，指节清楚，动作温和，手中端着一只旧竹簸箕，簸箕里是一个用暗朱红布裹紧的小襁褓，只见布包。素色旧宣纸背景。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，画面中没有任何文字。不要血液、伤口，不要露出婴儿的脸和身体，不要水印。"
+    },
+    {
+      "id": "REF-02",
+      "name": "襁褓",
+      "prompt_zh": "道具设定图，一个用暗朱红色粗布裹紧的小襁褓，布角打着一个结，只见布包，完全看不见里面。正面、侧面。素色旧宣纸背景。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，画面中没有任何文字。不要血液、伤口，不要露出婴儿的脸和身体，不要水印。"
+    }
+  ],
+  "frames": [
+    {
+      "id": "F01A",
+      "file": "frames/F01A.png",
+      "size": "1080x1920",
+      "references": [],
+      "edit_from": null,
+      "prompt_zh": "漆黑背景，一团揉皱的白纸正在半空中飞落，纸团边缘渗出暗朱红色的墨，动感强。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。不要血液、伤口，不要露出婴儿的脸和身体，不要水印。"
+    },
+    {
+      "id": "F01B",
+      "file": "frames/F01B.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01",
+        "REF-02"
+      ],
+      "edit_from": null,
+      "prompt_zh": "漆黑背景，一双墨黑色的大手端着竹簸箕，稳稳接住一个暗朱红色的小襁褓，侧光从左上方照下。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。不要血液、伤口，不要露出婴儿的脸和身体，不要水印。"
+    },
+    {
+      "id": "F02A",
+      "file": "frames/F02A.png",
+      "size": "1080x1920",
+      "references": [],
+      "edit_from": null,
+      "prompt_zh": "旧宣纸画面，四周布满刚炸开的浓墨，中央是一大片干净的空白。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。不要血液、伤口，不要露出婴儿的脸和身体，不要水印。"
+    },
+    {
+      "id": "F03A",
+      "file": "frames/F03A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01",
+        "REF-02"
+      ],
+      "edit_from": null,
+      "prompt_zh": "高墙夹着的一条极窄极深的巷子，地上放着一个小小的暗朱红色襁褓，一束光从墙缝落在它身上，一双墨黑色的手正从画面上方收回。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。不要血液、伤口，不要露出婴儿的脸和身体，不要水印。"
+    },
+    {
+      "id": "F04A",
+      "file": "frames/F04A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-02"
+      ],
+      "edit_from": null,
+      "prompt_zh": "窄巷里，成群巨大的墨黑色牛马剪影迎面狂奔而来，尘土飞扬，前景地上是一个小小的暗朱红色襁褓。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。不要血液、伤口，不要露出婴儿的脸和身体，不要水印。"
+    },
+    {
+      "id": "F05A",
+      "file": "frames/F05A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-02"
+      ],
+      "edit_from": null,
+      "prompt_zh": "辽阔的冰封河面，灰白的雾，正中央一个小小的暗朱红色襁褓，天空布满密密麻麻的墨黑色飞鸟。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。不要血液、伤口，不要露出婴儿的脸和身体，不要水印。"
+    },
+    {
+      "id": "F05B",
+      "file": "frames/F05B.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-02"
+      ],
+      "edit_from": "F05A",
+      "prompt_zh": "同一冰面，成千上万只墨黑色的鸟落下来，张开的翅膀层层叠叠，拢成一朵巨大的黑色花苞，缝隙里透出一点温暖的暗朱红。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。不要血液、伤口，不要露出婴儿的脸和身体，不要水印。"
+    },
+    {
+      "id": "F06A",
+      "file": "frames/F06A.png",
+      "size": "1080x1920",
+      "references": [
+        "REF-01",
+        "REF-02"
+      ],
+      "edit_from": null,
+      "prompt_zh": "冰面近景，黑鸟的翅膀向两侧打开，中间是暗朱红色的襁褓，一双墨黑色的大手从上方伸来，停在半空。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。不要血液、伤口，不要露出婴儿的脸和身体，不要水印。"
+    },
+    {
+      "id": "F07A",
+      "file": "frames/F07A.png",
+      "size": "1080x1920",
+      "references": [],
+      "edit_from": null,
+      "prompt_zh": "空旷的灰褐色大地，一个高大的墨色背影正在弯腰，把一株暗朱红色的小苗种进土里，天地极大。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。不要血液、伤口，不要露出婴儿的脸和身体，不要水印。"
+    },
+    {
+      "id": "F07B",
+      "file": "frames/F07B.png",
+      "size": "1080x1920",
+      "references": [],
+      "edit_from": "F07A",
+      "prompt_zh": "同一背影直起身，暗朱红色的谷穗从他脚下铺满整片大地，一直到天边，远处有许多很小的人影在收割。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。不要血液、伤口，不要露出婴儿的脸和身体，不要水印。"
+    },
+    {
+      "id": "F08A",
+      "file": "frames/F08A.png",
+      "size": "1080x1920",
+      "references": [],
+      "edit_from": null,
+      "prompt_zh": "旧宣纸画面，几缕暗朱红色的谷穗在四周边缘随风轻摆，中央是一大片干净的空白。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。不要血液、伤口，不要露出婴儿的脸和身体，不要水印。"
+    },
+    {
+      "id": "F09A",
+      "file": "frames/F09A.png",
+      "size": "1080x1920",
+      "references": [],
+      "edit_from": null,
+      "prompt_zh": "漆黑背景，地上躺着开头那团揉皱的白纸，一只墨黑色的手从上方伸下来，停在纸团上方。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。不要血液、伤口，不要露出婴儿的脸和身体，不要水印。"
+    },
+    {
+      "id": "F10A",
+      "file": "frames/F10A.png",
+      "size": "1080x1920",
+      "references": [],
+      "edit_from": null,
+      "prompt_zh": "漆黑背景，一面旧铜镜，镜中是一个墨黑色的人影剪影，正抬手指着自己的胸口。暗黑国风二维动画，水墨晕染质感，人物为皮影般的剪影造型，旧宣纸纹理，墨黑与灰褐低饱和色调，唯一的亮色是暗朱红，侧逆光，薄雾，大面积留白，人物面部始终隐在阴影中，竖屏9:16，主体位于画面中上部，下方四分之一保持干净，画面中没有任何文字。不要血液、伤口，不要露出婴儿的脸和身体，不要水印。"
+    }
+  ],
+  "clips": [
+    {
+      "id": "Q01",
+      "output": "clips/Q01.mp4",
+      "duration": 5,
+      "use_seconds": [
+        0,
+        5
+      ],
+      "timeline": [
+        0,
+        5
+      ],
+      "first_frame": "F01A",
+      "last_frame": "F01B",
+      "voiceover": "你说过的“放弃”，藏着两只手，要扔掉一个孩子。",
+      "hook": "扔掉的纸团，在半空变成了一个襁褓",
+      "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. A crumpled ball of white paper tumbles through the air in slow motion, already mid-fall on the first frame, dark vermilion ink seeping through its creases. As it falls the paper soaks fully vermilion, unfolds, softens into cloth and wraps itself into a small tied bundle. Two large ink-black hands rise from below holding a bamboo winnowing basket and catch it gently. The camera follows it down, then holds still. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Paper crumpled and thrown, air rushing past it, the rustle turning into soft cloth, then a light landing on woven bamboo.\n\nnon_diegetic_music: N/A",
+      "accept": "第一帧就在动；纸变布的过程连贯；只见布包",
+      "retry_hint": "变形突兀：让红墨完全盖住纸团的一瞬间剪接"
+    },
+    {
+      "id": "Q02",
+      "output": "clips/Q02.mp4",
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "timeline": [
+        5,
+        12
+      ],
+      "first_frame": "F02A",
+      "last_frame": null,
+      "voiceover": "上面是孩子，中间是簸箕，下面，是两只手。合起来，就是弃。",
+      "hook": "古字现身，三个部分依次变红",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. Static shot of aged rice paper. Heavy wet ink around the edges recedes quickly outward, leaving the center completely clean and empty. The ink at the edges keeps breathing slowly. At the five-second mark one circular shock wave ripples out from the center and lifts fine dust. The center stays empty the entire time, with no strokes, marks or shapes. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Wet ink sliding back across paper, quiet, then one deep drum-like thud at five seconds and dust settling.\n\nnon_diegetic_music: N/A",
+      "accept": "中央始终空白，古字后期叠加",
+      "retry_hint": "中央冒出笔画：用首帧静图加后期震动代替"
+    },
+    {
+      "id": "Q03",
+      "output": "clips/Q03.mp4",
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "timeline": [
+        12,
+        18
+      ],
+      "first_frame": "F03A",
+      "last_frame": null,
+      "voiceover": "传说真有个孩子，名字就叫弃。刚出生，就被丢在窄巷里。",
+      "hook": "那双手收回去时，停了一下",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. A very deep, very narrow alley between towering ink-black walls. Two large hands set a small vermilion bundle down on the ground and slowly withdraw upward out of frame, hesitating once. The bundle is left alone in a thin strip of light. Dust on the ground begins to tremble. The camera pulls out with small amplitude at slow speed. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Cloth touching stone, a held breath, footsteps leaving, then a low distant rumble making pebbles tremble.\n\nnon_diegetic_music: N/A",
+      "accept": "手的迟疑看得见；襁褓很小，巷子极高",
+      "retry_hint": "手没有迟疑：后期在中途定格 8 帧"
+    },
+    {
+      "id": "Q04",
+      "output": "clips/Q04.mp4",
+      "duration": 5,
+      "use_seconds": [
+        0,
+        5
+      ],
+      "timeline": [
+        18,
+        23
+      ],
+      "first_frame": "F04A",
+      "last_frame": null,
+      "voiceover": "牛马狂奔过来，全都绕开了他。",
+      "hook": "万马奔来，像河水绕过石头",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. Low angle from behind the small vermilion bundle. A thundering herd of enormous ink-black oxen and horses charges straight toward it down the narrow alley. At the last instant the whole herd splits in two like a river around a stone, hooves passing on both sides without touching it. The last calf slows down, lowers its head, sniffs the bundle, then trots after the others. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Thunderous hooves getting louder and louder, rushing past on both sides, then fading, and one small curious snort.\n\nnon_diegetic_music: N/A",
+      "accept": "从中间分开的一刻看得清；襁褓完好不动",
+      "retry_hint": "没有分开：改用侧面俯拍；小牛嗅一下可以单独出一条"
+    },
+    {
+      "id": "Q05",
+      "output": "clips/Q05.mp4",
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "timeline": [
+        23,
+        30
+      ],
+      "first_frame": "F05A",
+      "last_frame": "F05B",
+      "voiceover": "又被扔到冰上。成群的鸟飞下来，用翅膀盖住他。",
+      "hook": "万鸟落下，翅膀合成一朵黑色的花",
+      "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 7.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. An immense frozen river under pale mist, one tiny vermilion bundle in the exact center. The sky darkens as tens of thousands of ink-black birds wheel overhead in a vast spiral. They pour down around the bundle, land in rings and spread their wings over it, layer upon layer, closing like the petals of an enormous black flower, until only a warm vermilion glow shows through the gaps. Falling snow stops against their backs. The camera begins wide and slowly pushes in. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Bitter wind over ice, one crack of the frozen river, then a storm of wings descending, folding, and sudden warm muffled stillness.\n\nnon_diegetic_music: N/A",
+      "accept": "翅膀合拢成花的形状；缝里透出红光",
+      "retry_hint": "鸟群杂乱：以 F05B 为准，减少飞行时间"
+    },
+    {
+      "id": "Q06",
+      "output": "clips/Q06.mp4",
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "timeline": [
+        30,
+        37
+      ],
+      "first_frame": "F06A",
+      "last_frame": null,
+      "voiceover": "那双手，又把他抱了回来。原来扔掉和抱起，是同一双手。",
+      "hook": "同一双手，这次是来抱他的",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. The black wings open like petals. The same two large ink-black hands that left the bundle now reach down from above. They stop in mid-air, trembling, for two full seconds. Then they slide beneath the bundle, lift it, and draw it close, wrapping around it completely. The birds burst upward all at once into a brightening sky. The camera pushes in with small amplitude at slow speed. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Wings opening, silence, one unsteady breath, cloth gathered tightly, then a thousand wings lifting away.\n\nnon_diegetic_music: N/A",
+      "accept": "手停住两秒；抱紧的动作温柔",
+      "retry_hint": "手变样：首帧用 REF-01 的手；抱起动作太快就放慢 1.3 倍"
+    },
+    {
+      "id": "Q07",
+      "output": "clips/Q07.mp4",
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "timeline": [
+        37,
+        44
+      ],
+      "first_frame": "F07A",
+      "last_frame": "F07B",
+      "voiceover": "后来，他教天下人种庄稼。被扔掉的那个，养活了所有人。",
+      "hook": "一株苗，铺满整片大地",
+      "prompt": "How the reference pictures align with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 7.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. A tall silhouette seen from behind bends down on vast barren grey earth and presses one small vermilion seedling into the soil. From that single point, rows of vermilion grain race outward in every direction, over plains and hills to the horizon, until the whole land sways like a red sea. Tiny figures appear among the crops, harvesting. He straightens up. The camera pedestals up and pulls out with large amplitude. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: One hand pressing soil, a small sprout breaking through, then an ever-widening rustle of grain rolling to the horizon like surf.\n\nnon_diegetic_music: N/A",
+      "accept": "从一点向外蔓延；最后极其辽阔",
+      "retry_hint": "蔓延不明显：拆成种下和铺开两条"
+    },
+    {
+      "id": "Q08",
+      "output": "clips/Q08.mp4",
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "timeline": [
+        44,
+        50
+      ],
+      "first_frame": "F08A",
+      "last_frame": null,
+      "voiceover": "今天的弃，簸箕没了，孩子和两只手，还在。",
+      "hook": "簸箕散去，孩子和两只手还在",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. Static shot of clean aged rice paper. A few vermilion ears of grain sway softly at the edges. A light wind passes from left to right carrying a little ink dust away. The center of the paper stays completely empty the entire time, with no strokes, marks or shapes. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: Grain rustling softly, a light wind, one small knock of bamboo falling away.\n\nnon_diegetic_music: N/A",
+      "accept": "中央始终空白",
+      "retry_hint": "同 Q02"
+    },
+    {
+      "id": "Q09",
+      "output": "clips/Q09.mp4",
+      "duration": 6,
+      "use_seconds": [
+        0,
+        6
+      ],
+      "timeline": [
+        50,
+        56
+      ],
+      "first_frame": "F09A",
+      "last_frame": null,
+      "voiceover": "下次想放弃，记得那双手。它们也能，把东西抱回来。",
+      "hook": "捡回来的纸团里，长出了一棵小苗",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. The crumpled ball of paper from the opening lies on the dark floor. A hand reaches into the light, hesitates above it, then picks it up. Both hands slowly smooth the paper open on the floor, crease by crease. Soft warm light spreads from the paper itself, and between the creases one tiny vermilion sprout stands up. The camera remains static. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: A quiet room, paper picked up, slow careful smoothing, crease after crease, one tiny pop of a sprout.\n\nnon_diegetic_music: N/A",
+      "accept": "展开纸的动作慢；纸上没有字；小苗很小",
+      "retry_hint": "纸上出现字迹：强调 completely blank paper"
+    },
+    {
+      "id": "Q10",
+      "output": "clips/Q10.mp4",
+      "duration": 7,
+      "use_seconds": [
+        0,
+        7
+      ],
+      "timeline": [
+        56,
+        63
+      ],
+      "first_frame": "F10A",
+      "last_frame": null,
+      "voiceover": "下一个字，你说得最多。可它原来，是一件兵器。猜到了吗？",
+      "hook": "照镜子，照出一件带齿的兵器",
+      "prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Dark Chinese 2D animation with bleeding ink-wash texture on aged rice paper, shadow-puppet-like silhouettes, ink black and grey-brown with dark vermilion as the only accent color. An old bronze mirror in darkness reflects a black human silhouette pointing at its own chest. The silhouette tilts its head. Slowly, from behind its shoulder, a long ancient weapon with a row of jagged teeth rises and unfolds as if it had always been part of the body, its edge catching one line of dark vermilion light. The figure freezes. At the five-second mark the light cuts out instantly and the frame stays completely black. No subtitles, no on-screen text, no watermark, no spoken words.\n\noverall_soundscape: A low metallic hum, a finger tapping cloth twice, then a slow scrape of toothed metal, cut off into total silence.\n\nnon_diegetic_music: N/A",
+      "accept": "看不见脸；兵器的齿清楚；5 秒处全黑",
+      "retry_hint": "兵器太像现代锯子：加 ancient Chinese halberd-like blade with teeth"
+    }
+  ],
+  "glyph_overlay": {
+    "on_clip": "Q02、Q08",
+    "box_px": 1100,
+    "center": [
+      540,
+      760
+    ],
+    "timeline": [
+      {
+        "t": 5.4,
+        "asset": "assets/弃-甲骨文-全墨.png",
+        "do": "随墨退去显现"
+      },
+      {
+        "t": 5.8,
+        "asset": "assets/弃-甲骨文-孩子红.png",
+        "do": "说\"孩子\""
+      },
+      {
+        "t": 7.2,
+        "asset": "assets/弃-甲骨文-簸箕红.png",
+        "do": "说\"簸箕\""
+      },
+      {
+        "t": 8.4,
+        "asset": "assets/弃-甲骨文-双手红.png",
+        "do": "说\"两只手\""
+      },
+      {
+        "t": 9.8,
+        "asset": "assets/弃-甲骨文-全墨.png",
+        "do": "恢复全墨，微微颤动"
+      },
+      {
+        "t": 10.9,
+        "asset": "assets/弃-楷书-全墨.png",
+        "do": "从130%砸到100%，对准最重的鼓；12.0 秒消失"
+      },
+      {
+        "t": 44.4,
+        "asset": "assets/弃-甲骨文-全墨.png",
+        "do": "淡入"
+      },
+      {
+        "t": 45.6,
+        "asset": "assets/弃-甲骨文-无簸箕.png",
+        "do": "说\"簸箕没了\"，0.6 秒溶解，簸箕像灰一样散去"
+      },
+      {
+        "t": 47.0,
+        "asset": "assets/弃-楷书-孩子红.png",
+        "do": "说\"孩子\"，0.4 秒溶解成楷书"
+      },
+      {
+        "t": 48.0,
+        "asset": "assets/弃-楷书-双手红.png",
+        "do": "说\"两只手\""
+      },
+      {
+        "t": 49.0,
+        "asset": "assets/弃-楷书-全墨.png",
+        "do": "停住，50.0 秒消失"
+      }
+    ]
+  },
+  "voice": {
+    "style_zh": "中年男声，低沉、干净、近距离收音，像深夜在耳边讲一件旧案。语速中等偏慢，每分钟约240字。克制，不煽情，不要播音腔，不要刻意恐怖。",
+    "lines": [
+      {
+        "clip": "Q01",
+        "text": "你说过的“放弃”，藏着两只手，要扔掉一个孩子。",
+        "start": 0.4,
+        "end": 4.7,
+        "direction": "不铺垫，直接说；\"孩子\"压低"
+      },
+      {
+        "clip": "Q02",
+        "text": "上面是孩子，中间是簸箕，下面，是两只手。",
+        "start": 5.7,
+        "end": 9.6,
+        "direction": "一样一样指给人看"
+      },
+      {
+        "clip": "Q02",
+        "text": "合起来，就是弃。",
+        "start": 10,
+        "end": 11.6,
+        "direction": "停半秒再说\"弃\"，短促"
+      },
+      {
+        "clip": "Q03",
+        "text": "传说真有个孩子，名字就叫弃。",
+        "start": 12.3,
+        "end": 14.9,
+        "direction": "讲故事的口气"
+      },
+      {
+        "clip": "Q03",
+        "text": "刚出生，就被丢在窄巷里。",
+        "start": 15.3,
+        "end": 17.7,
+        "direction": "平静，不煽情"
+      },
+      {
+        "clip": "Q04",
+        "text": "牛马狂奔过来，全都绕开了他。",
+        "start": 18.8,
+        "end": 21.8,
+        "direction": "前快后慢"
+      },
+      {
+        "clip": "Q05",
+        "text": "又被扔到冰上。",
+        "start": 23.4,
+        "end": 24.8,
+        "direction": "更冷"
+      },
+      {
+        "clip": "Q05",
+        "text": "成群的鸟飞下来，用翅膀盖住他。",
+        "start": 25.8,
+        "end": 29.2,
+        "direction": "慢慢变暖"
+      },
+      {
+        "clip": "Q06",
+        "text": "那双手，又把他抱了回来。",
+        "start": 31.6,
+        "end": 33.8,
+        "direction": "放轻"
+      },
+      {
+        "clip": "Q06",
+        "text": "原来扔掉和抱起，是同一双手。",
+        "start": 34.2,
+        "end": 36.8,
+        "direction": "全片的中心，慢"
+      },
+      {
+        "clip": "Q07",
+        "text": "后来，他教天下人种庄稼。",
+        "start": 37.6,
+        "end": 40,
+        "direction": "平实"
+      },
+      {
+        "clip": "Q07",
+        "text": "被扔掉的那个，养活了所有人。",
+        "start": 40.8,
+        "end": 43.6,
+        "direction": "\"所有人\"放慢"
+      },
+      {
+        "clip": "Q08",
+        "text": "今天的弃，簸箕没了，孩子和两只手，还在。",
+        "start": 44.6,
+        "end": 49,
+        "direction": "像发现了一个秘密"
+      },
+      {
+        "clip": "Q09",
+        "text": "下次想放弃，记得那双手。",
+        "start": 50.4,
+        "end": 52.6,
+        "direction": "对着一个人说"
+      },
+      {
+        "clip": "Q09",
+        "text": "它们也能，把东西抱回来。",
+        "start": 53.2,
+        "end": 55.6,
+        "direction": "很轻，暖的"
+      },
+      {
+        "clip": "Q10",
+        "text": "下一个字，你说得最多。",
+        "start": 56.4,
+        "end": 58.4,
+        "direction": "压低，重新吊起来"
+      },
+      {
+        "clip": "Q10",
+        "text": "可它原来，是一件兵器。",
+        "start": 58.8,
+        "end": 60.8,
+        "direction": "\"兵器\"稍重"
+      },
+      {
+        "clip": "Q10",
+        "text": "猜到了吗？",
+        "start": 61.4,
+        "end": 62.4,
+        "direction": "黑屏里说"
+      }
+    ]
+  },
+  "music": {
+    "zh": "纯器乐，沿用第 1 集的音色：大鼓、古琴单音、箫、低音脉冲。0到5秒低频脉冲和下坠音；5到12秒安静，11秒一记最重的鼓；12到18秒箫的长音；18到22秒大鼓急促，22秒骤停；23到30秒阴冷长音，26秒起弦乐慢慢变暖；30到37秒只剩古琴单音；37到44秒弦乐全部展开，全片唯一一次放开；44到56秒轻而暖的拨弦；56秒回到阴冷低音，61秒戛然而止。无人声",
+    "en": "Instrumental only, same palette as episode 1: dagu drums, single guqin notes, xiao, low pulses. 0-5s low pulse and falling tone; 5-12s quiet with the heaviest drum hit at 11s; 12-18s long xiao note; 18-22s urgent drums, hard stop at 22s; 23-30s cold drone, strings slowly warming from 26s; 30-37s single guqin notes only; 37-44s strings fully open, the only release; 44-56s light warm plucks; 56s cold drone returns; abrupt stop at 61s. No vocals"
+  },
+  "extra_sfx": [
+    {
+      "time": 11,
+      "sound": "全片最重的一鼓，对准楷书\"弃\"砸下"
+    },
+    {
+      "time": 61,
+      "sound": "所有声音切断，黑屏留白两秒"
+    }
+  ]
+}
